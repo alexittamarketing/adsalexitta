@@ -14,7 +14,9 @@ fs.mkdirSync(TMP, { recursive: true });
 
 const asset = f => fs.readFileSync(path.join(__dirname, "assets", f), "utf8");
 const X = "M381.83 782.89L344.1 816.29V779.2L361.12 764.43L344.1 749.66V711.92L381.83 745.96L426.46 704.86V743.23L402.06 764.43L426.46 785.62V824Z";
-const CTA_URL = "https://wa.me/56953844427?text=" + encodeURIComponent("Hola Alexandra, descargué Mi negocio en una página y quiero agendar una ASESORÍA 1 a 1");
+// El nombre del material se toma del <title> de su plantilla.html
+const NOMBRE = (fs.readFileSync(path.join(SRC, "plantilla.html"), "utf8").match(/<title>(.*?) ·/) || [, "tu material"])[1];
+const CTA_URL = "https://wa.me/56953844427?text=" + encodeURIComponent(`Hola Alexandra, descargué ${NOMBRE} y quiero agendar una ASESORÍA 1 a 1`);
 // Precio de la asesoría 1 a 1: déjalo vacío para no mostrarlo. Ej: "$00.000"
 const PRECIO_ASESORIA = "$50.000";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -61,7 +63,8 @@ function sheet(ej) {
 }
 
 (async () => {
-  const { EJEMPLO } = require(path.join(SRC, "contenido.js"));
+  const hasContenido = fs.existsSync(path.join(SRC, "contenido.js"));
+  const EJEMPLO = hasContenido ? require(path.join(SRC, "contenido.js")).EJEMPLO : null;
   let html = fs.readFileSync(path.join(SRC, "plantilla.html"), "utf8");
   const logo = asset("logo.svg");
   html = html
@@ -71,8 +74,8 @@ function sheet(ej) {
     .replaceAll("{{QR}}", asset("qr-asesoria.svg"))
     .replaceAll("{{PRECIO_ASESORIA}}", PRECIO_ASESORIA ? `<div class="price">${PRECIO_ASESORIA}<small>CLP · 60 minutos</small></div>` : "")
     .replaceAll("{{CTA_URL}}", esc(CTA_URL))
-    .replace("{{SHEET_BLANK}}", sheet(null))
-    .replace("{{SHEET_EXAMPLE}}", sheet(EJEMPLO));
+    .replace("{{SHEET_BLANK}}", () => sheet(null))
+    .replace("{{SHEET_EXAMPLE}}", () => sheet(EJEMPLO));
   const htmlPath = path.join(TMP, "render.html");
   fs.writeFileSync(htmlPath, html);
 
@@ -81,15 +84,18 @@ function sheet(ej) {
   await page.goto("file://" + htmlPath, { waitUntil: "networkidle" });
   await page.evaluate(() => document.fonts.ready);
 
-  // Posiciones de los campos rellenables (página 2), en puntos PDF
+  // Posiciones de los campos rellenables (elementos con data-field), en puntos PDF y con su página
   const fields = await page.evaluate(() => {
-    const sec = document.getElementById("plantilla").getBoundingClientRect();
-    return [...document.querySelectorAll("#plantilla [data-field]")].map(el => {
-      const r = el.getBoundingClientRect();
-      return { name: el.dataset.field, multi: !!el.dataset.multi, x: (r.left - sec.left) * 0.75, y: (r.top - sec.top) * 0.75, w: r.width * 0.75, h: r.height * 0.75 };
+    const secs = [...document.querySelectorAll("section.page")];
+    return secs.flatMap((sec, pageIndex) => {
+      const s = sec.getBoundingClientRect();
+      return [...sec.querySelectorAll("[data-field]")].map(el => {
+        const r = el.getBoundingClientRect();
+        return { page: pageIndex, name: el.dataset.field, multi: !!el.dataset.multi, x: (r.left - s.left) * 0.75, y: (r.top - s.top) * 0.75, w: r.width * 0.75, h: r.height * 0.75 };
+      });
     });
   });
-  fs.writeFileSync(path.join(TMP, "campos.json"), JSON.stringify({ page: 1, fields }, null, 1));
+  fs.writeFileSync(path.join(TMP, "campos.json"), JSON.stringify({ fields }, null, 1));
 
   await page.pdf({ path: path.join(TMP, "base.pdf"), width: "8.5in", height: "11in", printBackground: true, preferCSSPageSize: true });
 
