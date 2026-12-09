@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cuatro preguntas para entender una campaña · alexitta marketing</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Fuente del PDF "Cuatro preguntas para entender una campaña". Se convierte con _fuentes/build.js
+   Tamaño carta. Los elementos con data-field se vuelven campos rellenables. */
+@page{size:8.5in 11in;margin:0}
+:root{--v:#6300ff;--vd:#4a00c2;--m:#2e0a75;--y:#fcee21;--w:#fff;--ink:#1d0b4a;--soft:#5b5480;--line:#e6e1f5;--tint:#f5f2ff;--v2:#7d2bff;--red:#b03a5b}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font:10pt/1.45 "Plus Jakarta Sans",sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;margin:0;line-height:1.08}
+p{margin:0}
+.page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+.foot{position:absolute;left:.55in;right:.55in;bottom:.32in;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--soft)}
+.foot b{color:var(--v);font-weight:700}
+.tag{display:inline-block;background:var(--m);color:var(--y);font-weight:800;font-size:9pt;letter-spacing:.06em;padding:5px 13px;border-radius:999px}
+
+/* ---------- PORTADA ---------- */
+.cover-top{background:var(--v);color:var(--w);height:6.15in;padding:.6in .7in 0;position:relative;overflow:hidden}
+.cover-top .logo{width:1.55in}
+.cover-top .logo svg{width:100%;height:auto;display:block}
+.cover-top .logo path{fill:#fff}
+.cover-top .logo path[fill="#2e0a75"]{fill:var(--y)}
+.cover-top .tag{margin-top:.7in}
+.cover-top h1{font-size:48pt;color:#fff;max-width:5.3in;margin-top:.22in}
+.cover-top .sub{font-size:13pt;color:#efe8ff;max-width:4.75in;margin-top:.2in;line-height:1.45}
+.cover-top .q{position:absolute;right:.55in;bottom:.5in;display:grid;grid-template-columns:repeat(2,.95in);gap:.14in}
+.cover-top .q span{height:.95in;border-radius:16px;display:grid;place-items:center;font:600 40pt Fraunces,serif}
+.cover-top .q span:nth-child(1){background:var(--w);color:var(--m)}
+.cover-top .q span:nth-child(2){background:var(--y);color:var(--m)}
+.cover-top .q span:nth-child(3){background:var(--v2);color:#fff}
+.cover-top .q span:nth-child(4){background:var(--m);color:var(--y)}
+.cover-bot{padding:.4in .7in 0}
+.cover-bot h2{font-size:19pt;color:var(--m)}
+.cover-bot .lead{font-size:10.3pt;color:var(--soft);margin-top:.08in;max-width:6.9in}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:.2in;margin-top:.2in}
+.how div{border-top:3px solid var(--y);padding-top:.1in}
+.how b{display:block;font:600 22pt/1 Fraunces,serif;color:var(--v);margin-bottom:.06in}
+.how p{font-size:9pt;color:var(--soft)}
+.how strong{display:block;color:var(--m);font-size:10pt;margin-bottom:2px}
+.cover-note{margin-top:.26in;background:var(--tint);border-radius:12px;padding:.13in .18in;font-size:9pt;color:var(--soft)}
+.cover-note strong{color:var(--m)}
+
+/* ---------- PÁGINAS DE PREGUNTA ---------- */
+.qpage{padding:.45in .55in 0}
+.qhead{display:flex;align-items:center;justify-content:space-between;padding-bottom:.1in;border-bottom:3px solid var(--v)}
+.qhead .t{display:flex;align-items:center;gap:.12in;font:600 12.5pt Fraunces,serif;color:var(--m)}
+.qhead .t svg{width:.2in;fill:var(--v)}
+.qhead small{font-size:8pt;font-weight:800;letter-spacing:.06em;color:var(--v)}
+.qtitle{display:grid;grid-template-columns:.85in 1fr;gap:.2in;align-items:center;margin-top:.24in}
+.num{width:.85in;height:.85in;border-radius:16px;display:grid;place-items:center;font:600 38pt Fraunces,serif}
+.n1{background:var(--v);color:#fff}.n2{background:var(--y);color:var(--m)}.n3{background:var(--v2);color:#fff}.n4{background:var(--m);color:var(--y)}
+.qtitle small{display:block;font-size:8pt;font-weight:800;letter-spacing:.07em;color:var(--v);margin-bottom:4px}
+.qtitle h2{font-size:24pt;color:var(--m)}
+.why{margin-top:.2in;font-size:10.6pt;line-height:1.5;color:var(--ink);padding-left:.16in;border-left:4px solid var(--y)}
+.why b{color:var(--m)}
+.cols{display:grid;grid-template-columns:1.08fr 1fr;gap:.18in;margin-top:.2in}
+.box{border-radius:12px;padding:.13in .16in}
+.how2{background:var(--tint)}
+.lbl{display:block;font-size:7.8pt;font-weight:800;letter-spacing:.07em;color:var(--v);margin-bottom:5px}
+.how2 ol{margin:0;padding-left:17px;font-size:9.2pt}
+.how2 li{margin-bottom:4px}
+.how2 li::marker{font-weight:800;color:var(--v)}
+.formula{margin-top:7px;background:#fff;border-radius:8px;padding:6px 10px;font-size:8.8pt;font-weight:700;color:var(--m);border:1.2px solid var(--line)}
+.err{border:1.2px solid #f0d3dc;background:#fff8fa}
+.err .lbl{color:var(--red)}
+.err p,.rec p{font-size:9pt;line-height:1.45}
+.rec{margin-top:.13in;background:var(--m);color:#efe8ff}
+.rec .lbl{color:var(--y)}
+.ej{margin-top:.18in;border:1.4px dashed #cfc6ee;border-radius:12px;padding:.1in .16in}
+.ej .hand{font:500 14pt/1.25 Caveat,cursive;color:var(--v);display:block}
+.mine{margin-top:.18in;border:1.4px solid var(--line);border-radius:12px;padding:.12in .16in .1in}
+.mine h3{font-size:13pt;color:var(--m);margin-bottom:.06in}
+.fields{display:grid;grid-template-columns:repeat(2,1fr);gap:.06in .24in;margin-bottom:.06in}
+.fields div{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:end;font-size:9pt;font-weight:600;color:var(--m)}
+.ln{display:block;border-bottom:1px solid #b9b0dc;height:21px}
+.area{position:relative;background:repeating-linear-gradient(to bottom,transparent 0,transparent 21px,#e2dcf5 21px,#e2dcf5 22px);background-position:0 1px}
+
+/* ---------- DIAGNÓSTICO ---------- */
+.dec{padding:.45in .55in 0}
+.dec h2{font-size:25pt;color:var(--m);margin-top:.22in}
+.dec .lead{font-size:10.4pt;color:var(--soft);margin-top:.08in;max-width:6.9in}
+.order{margin-top:.18in;display:grid;gap:.1in}
+.order>div{display:grid;grid-template-columns:.55in 1.85in 1fr;gap:.16in;align-items:center;border:1.2px solid var(--line);border-radius:12px;padding:.1in .14in}
+.order .num{width:.55in;height:.55in;border-radius:12px;font-size:22pt}
+.order h3{font-size:11.5pt;color:var(--m)}
+.order h3 small{display:block;font:700 7.6pt "Plus Jakarta Sans",sans-serif;letter-spacing:.06em;color:var(--v);margin-bottom:2px}
+.order p{font-size:8.9pt;color:var(--ink);line-height:1.4}
+.order p b{color:var(--red)}
+.key{margin-top:.16in;background:var(--y);border-radius:12px;padding:.13in .18in;font-size:10pt;color:var(--m)}
+.key b{font-family:Fraunces,serif;font-size:11.5pt}
+.next{margin-top:.16in;background:var(--m);border-radius:14px;padding:.17in .22in;color:#efe8ff}
+.next h3{font-size:15pt;color:var(--y)}
+.next .row{display:grid;grid-template-columns:2.1in 1fr;align-items:end;gap:.12in;margin-top:.1in;font-size:9.3pt;font-weight:600}
+.next .ln{border-color:#6b4fbf;height:22px}
+
+/* ---------- CIERRE + CTA ---------- */
+.cta{position:absolute;inset:0;background:var(--m);color:#efe8ff;padding:.6in .7in 0;overflow:hidden}
+.cta .logo{width:1.4in}
+.cta .logo svg{width:100%;height:auto;display:block}
+.cta .logo path{fill:#fff}
+.cta .logo path[fill="#2e0a75"]{fill:var(--y)}
+.cta .bigx{position:absolute;right:-.6in;top:2.1in;width:3in;fill:var(--v);opacity:.55}
+.cta .word{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:9pt;letter-spacing:.08em;color:var(--y);margin-top:.7in}
+.cta .word svg{width:8px;fill:var(--y)}
+.cta .word,.cta h2,.cta .lead,.cta .row,.cta .also{position:relative}
+.cta h2{font-size:34pt;color:#fff;margin-top:.12in;max-width:6in}
+.cta .lead{font-size:11.5pt;color:#d9cdfb;margin-top:.16in;max-width:5.4in}
+.cta .row{display:flex;gap:.4in;align-items:flex-end;margin-top:.36in}
+.cta ul{margin:0;padding:0;list-style:none}
+.cta li{padding-left:20px;position:relative;margin-bottom:7px;font-size:10.5pt}
+.cta li::before{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:50%;background:var(--y)}
+.price{font:600 30pt Fraunces,serif;color:#fff;margin-top:.18in}
+.price small{font:600 9.5pt "Plus Jakarta Sans",sans-serif;color:#cdbff5;margin-left:6px}
+.btn{display:inline-block;margin-top:.16in;background:var(--y);color:var(--m);font-weight:800;font-size:11.5pt;padding:12px 22px;border-radius:999px;text-decoration:none}
+.qr{width:1.4in;text-align:center;font-size:7.5pt;color:#cdbff5;flex:none}
+.qr svg{width:1.4in;height:1.4in;display:block;border-radius:10px;margin-bottom:6px}
+.also{margin-top:.5in;border-top:1px solid #4a2a99;padding-top:.18in;font-size:9.5pt;color:#cdbff5;max-width:6.4in}
+.also b{color:#fff}
+.cta .contact{position:absolute;left:.7in;right:.7in;bottom:.32in;display:flex;justify-content:space-between;font-size:8pt;color:#b9a9ef;border-top:1px solid #4a2a99;padding-top:.1in}
+.cta .contact a{color:#fff;text-decoration:none;font-weight:700}
+
+/* portada amarilla (pilar Decisiones con datos) */
+.cover-top.am{background:var(--y);color:var(--m);height:5.85in}
+.cover-top.am h1{font-size:44pt}
+.cover-top.am .tag{margin-top:.6in}
+.cover-top.am .logo path{fill:var(--v)}
+.cover-top.am .logo path[fill="#2e0a75"]{fill:var(--m)}
+.cover-top.am h1{color:var(--m);font-size:44pt}
+.cover-top.am .sub{color:var(--m)}
+.cover-top.am .q span:nth-child(2){background:var(--v);color:#fff}
+.chain{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:7px}
+.chain span{background:#fff;border:1.2px solid var(--line);border-radius:999px;padding:3px 9px;font-size:8.3pt;font-weight:700;color:var(--m)}
+.chain i{font-style:normal;color:var(--v);font-weight:800}
+</style>
+</head>
+<body>
+<section class="page">
+  <div class="cover-top am">
+    <div class="logo">{{LOGO}}</div>
+    <span class="tag">GUÍA GRATIS · DECISIONES CON DATOS</span>
+    <h1>Cuatro preguntas para entender una campaña</h1>
+    <p class="sub">Qué mirar en tus resultados para saber si tu publicidad está funcionando, y por qué. Las mismas preguntas que me hago cuando reviso una cuenta publicitaria.</p>
+    <div class="q" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span></div>
+  </div>
+  <div class="cover-bot">
+    <h2>Una campaña no se evalúa por cómo se ve, sino por lo que produce</h2>
+    <p class="lead">Mucho alcance, clics baratos, muchos «me gusta»… El panel de anuncios puede verse muy bien mientras tu caja no cambia, o verse mal justo cuando la campaña está funcionando. Estas preguntas te ayudan a leer tus campañas con criterio, en Meta, Google o cualquier plataforma, y a decidir si ajustar, esperar o apagar.</p>
+    <div class="how">
+      <div><b>1</b><strong>Abre tu administrador de anuncios</strong><p>Y tu registro de ventas del mismo período, aunque sea una planilla o tus conversaciones de WhatsApp.</p></div>
+      <div><b>2</b><strong>Responde pregunta por pregunta</strong><p>Cada una trae un método, el error más común, mi recomendación y un ejemplo.</p></div>
+      <div><b>3</b><strong>Decide qué hacer</strong><p>En la página 6 ves en qué orden revisarlas y si conviene ajustar, esperar o apagar.</p></div>
+    </div>
+    <p class="cover-note"><strong>¿Todavía no haces publicidad?</strong> Léela igual: te dice qué mirar desde tu primera campaña y qué pedirle a quien maneje tus anuncios. Puedes escribir directo en este PDF o imprimirlo.</p>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Marketing que entiende tu negocio</span><span>alexittamarketing.github.io/adsalexitta</span></div>
+</section>
+<section class="page">
+  <div class="qpage">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Cuatro preguntas para entender una campaña</span><small>PREGUNTA 1 DE 4</small></div>
+    <div class="qtitle"><div class="num n1">1</div><div><small>EL OBJETIVO DE LA CAMPAÑA</small><h2>¿Qué le pediste a la plataforma que consiguiera?</h2></div></div>
+    <p class="why">Las plataformas de anuncios son muy buenas para conseguir exactamente lo que les pides. Si eliges una campaña de tráfico, buscan a quienes hacen clic, no a quienes compran. Si promocionas una publicación, buscan interacción. <b>Muchas campañas «no funcionan» porque están consiguiendo algo distinto de lo que el negocio necesita.</b></p>
+    <div class="cols">
+      <div class="box how2"><span class="lbl">CÓMO RESPONDERLA</span>
+        <ol><li>Abre la campaña y mira qué objetivo elegiste: reconocimiento, tráfico, interacción, clientes potenciales, mensajes o ventas.</li><li>Mira qué cuenta como «resultado» en tu administrador de anuncios.</li><li>Compáralo con lo que tú necesitas que la persona haga: ¿visitar, escribirte, comprar?</li><li>Si no coinciden, ahí está tu primer ajuste.</li></ol>
+        <p class="formula">Objetivo de la campaña = el paso que necesitas que la persona dé</p>
+      </div>
+      <div>
+        <div class="box err"><span class="lbl">EL ERROR MÁS COMÚN</span><p>Usar el botón «Promocionar» de Instagram o Facebook esperando ventas. Esa opción suele buscar interacción o visitas al perfil. Sirve para algunas cosas, pero no reemplaza una campaña armada con un objetivo de contacto o de venta.</p></div>
+        <div class="box rec"><span class="lbl">MI RECOMENDACIÓN</span><p>Una campaña, un objetivo. Elige el resultado más cercano a la venta que tu negocio pueda medir de verdad: si cierras por WhatsApp, optimiza para mensajes; si vendes en tu web y la tienes bien medida, para compras. Y evalúa cada campaña solo por lo que le pediste.</p></div>
+      </div>
+    </div>
+    <div class="ej"><span class="lbl">EJEMPLO</span><span class="hand">Campaña de tráfico: 2.400 clics a $90 cada uno. Pero yo vendo por WhatsApp y llegaron 3 mensajes. Cambio el objetivo a mensajes.</span></div>
+    <div class="mine"><h3>Mi respuesta</h3>
+      <div class="fields"><div>Objetivo elegido<span class="ln" data-field="p1_objetivo"></span></div><div>Lo que cuenta como resultado<span class="ln" data-field="p1_resultado"></span></div><div>Lo que yo necesito<span class="ln" data-field="p1_necesito"></span></div></div>
+      <div class="area" style="height:110px" data-field="p1_notas" data-multi="1"></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía de Decisiones con datos</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+<section class="page">
+  <div class="qpage">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Cuatro preguntas para entender una campaña</span><small>PREGUNTA 2 DE 4</small></div>
+    <div class="qtitle"><div class="num n2">2</div><div><small>LA MÉTRICA CORRECTA</small><h2>¿La métrica que miras está cerca o lejos de la venta?</h2></div></div>
+    <p class="why">Impresiones, alcance, clics y costo por clic son fáciles de mostrar y suelen verse bien. Pero entre un clic y una venta pasan muchas cosas. <b>Las métricas lejanas sirven para diagnosticar; solo las cercanas a la venta te dicen si la campaña funciona.</b></p>
+    <div class="cols">
+      <div class="box how2"><span class="lbl">CÓMO RESPONDERLA</span>
+        <ol><li>Arma la cadena de tu campaña, del primer contacto a la venta.</li><li>Anota el número de cada eslabón en el mismo período.</li><li>Busca el eslabón donde se cae más gente.</li><li>Ese eslabón te dice qué revisar, no la campaña completa.</li></ol>
+        <div class="chain"><span>Personas que lo vieron</span><i>→</i><span>Clics</span><i>→</i><span>Consultas</span><i>→</i><span>Ventas</span></div>
+      </div>
+      <div>
+        <div class="box err"><span class="lbl">EL ERROR MÁS COMÚN</span><p>Celebrar un costo por clic bajo o un gran alcance sin mirar qué pasó después. Un clic barato que no consulta ni compra sigue siendo plata gastada.</p></div>
+        <div class="box rec"><span class="lbl">MI RECOMENDACIÓN</span><p>Elige una métrica principal, la más cercana a la venta que puedas medir, y decide con ella. Las demás úsalas para encontrar el problema: pocos clics apuntan al anuncio o al público; muchos clics sin consultas, a tu página o tu oferta; consultas sin ventas, a tu proceso comercial.</p></div>
+      </div>
+    </div>
+    <div class="ej"><span class="lbl">EJEMPLO</span><span class="hand">18.000 personas vieron el anuncio → 540 clics → 12 consultas → 2 ventas. El anuncio atrae, pero mi página no convence. Ahí está el problema.</span></div>
+    <div class="mine"><h3>Mi respuesta</h3>
+      <div class="fields"><div>Personas que lo vieron<span class="ln" data-field="p2_vieron"></span></div><div>Clics<span class="ln" data-field="p2_clics"></span></div><div>Consultas<span class="ln" data-field="p2_consultas"></span></div><div>Ventas<span class="ln" data-field="p2_ventas"></span></div></div>
+      <div class="area" style="height:110px" data-field="p2_notas" data-multi="1"></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía de Decisiones con datos</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+<section class="page">
+  <div class="qpage">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Cuatro preguntas para entender una campaña</span><small>PREGUNTA 3 DE 4</small></div>
+    <div class="qtitle"><div class="num n3">3</div><div><small>EL TIEMPO Y EL PRESUPUESTO</small><h2>¿Le diste a la campaña el tiempo y el presupuesto para aprender?</h2></div></div>
+    <p class="why">Las plataformas necesitan reunir suficientes resultados para entender a quién mostrarle tus anuncios. Mientras tanto, los resultados son inestables y suelen salir más caros. <b>Si cambias la campaña cada dos días o repartes poco presupuesto en muchos grupos de anuncios, la reinicias una y otra vez y nunca termina de aprender.</b></p>
+    <div class="cols">
+      <div class="box how2"><span class="lbl">CÓMO RESPONDERLA</span>
+        <ol><li>¿Cuántos días lleva activa sin cambios importantes de presupuesto, público o anuncios?</li><li>¿Cuántos resultados consigue por semana cada grupo de anuncios?</li><li>¿La plataforma la muestra «en aprendizaje» o con «aprendizaje limitado»?</li><li>¿Tu presupuesto alcanza para juntar varios resultados por semana?</li></ol>
+        <p class="formula">Presupuesto semanal ÷ costo por resultado = resultados posibles por semana</p>
+      </div>
+      <div>
+        <div class="box err"><span class="lbl">EL ERROR MÁS COMÚN</span><p>Juzgar una campaña a los tres días, o tocarla todos los días para «mejorarla». Cada cambio grande puede devolver la campaña a la etapa de aprendizaje y hacerte pagar de nuevo por ella.</p></div>
+        <div class="box rec"><span class="lbl">MI RECOMENDACIÓN</span><p>Dale al menos una semana sin cambios grandes antes de evaluarla. Concentra el presupuesto en pocos grupos de anuncios. Y si no alcanza para juntar suficientes ventas por semana, optimiza para un paso anterior y más frecuente, como mensajes o formularios.</p></div>
+      </div>
+    </div>
+    <div class="ej"><span class="lbl">EJEMPLO</span><span class="hand">$70.000 a la semana ÷ $35.000 por venta = 2 ventas por semana. Muy poco para que aprenda. Mejor optimizo para mensajes, que me cuestan $3.500.</span></div>
+    <div class="mine"><h3>Mi respuesta</h3>
+      <div class="fields"><div>Días activa sin cambios<span class="ln" data-field="p3_dias"></span></div><div>Resultados por semana<span class="ln" data-field="p3_resultados"></span></div><div>Presupuesto semanal<span class="ln" data-field="p3_presupuesto"></span></div><div>Costo por resultado<span class="ln" data-field="p3_costo"></span></div></div>
+      <div class="area" style="height:110px" data-field="p3_notas" data-multi="1"></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía de Decisiones con datos</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+<section class="page">
+  <div class="qpage">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Cuatro preguntas para entender una campaña</span><small>PREGUNTA 4 DE 4</small></div>
+    <div class="qtitle"><div class="num n4">4</div><div><small>LA FUENTE DE VERDAD</small><h2>¿Lo que dice la plataforma coincide con lo que pasa en tu caja?</h2></div></div>
+    <p class="why">Cada plataforma cuenta los resultados con sus propias reglas: puede atribuirse ventas que ocurrieron días después de un clic o de ver un anuncio, y si usas dos plataformas, ambas pueden contar la misma venta. <b>El panel de anuncios es una referencia, no tu contabilidad.</b></p>
+    <div class="cols">
+      <div class="box how2"><span class="lbl">CÓMO RESPONDERLA</span>
+        <ol><li>Elige un período, por ejemplo el último mes.</li><li>Anota las ventas o contactos que reporta la plataforma.</li><li>Anota tus ventas reales del mismo período y cuántas llegaron por anuncios. Para saberlo, pregunta «¿cómo nos conociste?».</li><li>Compara ambos números.</li></ol>
+        <p class="formula">Ventas reales por anuncios ÷ ventas según la plataforma = cuánto puedes confiar en el panel</p>
+      </div>
+      <div>
+        <div class="box err"><span class="lbl">EL ERROR MÁS COMÚN</span><p>Irse a un extremo: creerle todo al panel, o no creerle nada y apagar campañas que sí traían clientes, aunque llegaran por otra puerta, como una búsqueda en Google días después de ver tu anuncio.</p></div>
+        <div class="box rec"><span class="lbl">MI RECOMENDACIÓN</span><p>Define tu fuente de verdad: tu registro de ventas o tu CRM. Usa enlaces con seguimiento (UTM) y pregunta siempre cómo te conocieron. Cuando sabes cuánto se parece lo que dice la plataforma a lo que entra a tu caja, puedes leer el panel con confianza.</p></div>
+      </div>
+    </div>
+    <div class="ej"><span class="lbl">EJEMPLO</span><span class="hand">Meta dice 20 ventas en noviembre. En mi planilla hay 14 clientes que dijeron venir por Instagram. Mi relación real es 7 de cada 10.</span></div>
+    <div class="mine"><h3>Mi respuesta</h3>
+      <div class="fields"><div>Período<span class="ln" data-field="p4_periodo"></span></div><div>Ventas según la plataforma<span class="ln" data-field="p4_plataforma"></span></div><div>Ventas reales por anuncios<span class="ln" data-field="p4_reales"></span></div><div>Relación (reales ÷ plataforma)<span class="ln" data-field="p4_relacion"></span></div></div>
+      <div class="area" style="height:110px" data-field="p4_notas" data-multi="1"></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía de Decisiones con datos</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+<section class="page">
+  <div class="dec">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Cuatro preguntas para entender una campaña</span><small>TU DECISIÓN</small></div>
+    <h2>¿Ajustar, esperar o apagar?</h2>
+    <p class="lead">Revisa tus respuestas en este orden. Si una falla, corrígela antes de pasar a la siguiente: no tiene sentido juzgar los resultados de una campaña que está buscando lo que no corresponde o que se mide con números en los que no confías.</p>
+    <div class="order">
+      <div><div class="num n1">1</div><h3><small>PRIMERO</small>¿Busca lo que tu negocio necesita?</h3><p>Si no: <b>ajusta el objetivo.</b> Todo lo demás se evalúa después de corregir esto.</p></div>
+      <div><div class="num n4">4</div><h3><small>SEGUNDO</small>¿Confías en tus números?</h3><p>Si no: <b>arma tu fuente de verdad</b> antes de decidir. Pregunta cómo te conocieron y usa enlaces con seguimiento.</p></div>
+      <div><div class="num n3">3</div><h3><small>TERCERO</small>¿Ya tuvo tiempo de aprender?</h3><p>Si no: <b>espera.</b> Al menos una semana sin cambios grandes, con el presupuesto concentrado.</p></div>
+      <div><div class="num n2">2</div><h3><small>CUARTO</small>¿Dónde se corta la cadena?</h3><p>Ajusta <b>solo ese eslabón</b>: el anuncio, el público, tu página, tu oferta o tu proceso de venta.</p></div>
+    </div>
+    <p class="key"><b>Apaga una campaña solo cuando busca lo correcto, tus números son confiables, tuvo tiempo de aprender y aun así no trae resultados a un costo que tu negocio pueda pagar.</b> Antes de eso, casi siempre hay algo que ajustar, y apagar a tiempo también es una buena decisión cuando se toma con datos.</p>
+    <div class="next">
+      <h3>Mi decisión</h3>
+      <div class="row"><span>Voy a ajustar, esperar o apagar</span><span class="ln" data-field="decision"></span></div>
+      <div class="row"><span>Lo que cambio</span><span class="ln" data-field="cambio"></span></div>
+      <div class="row"><span>Cuándo lo reviso</span><span class="ln" data-field="revision"></span></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía de Decisiones con datos</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+<!-- ================= 7 · SIGUIENTE PASO ================= -->
+<section class="page">
+  <div class="cta">
+    <div class="logo">{{LOGO}}</div>
+    <svg class="bigx" viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>
+    <span class="word"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>EL SIGUIENTE PASO · ASESORÍA 1 A 1</span>
+    <h2>¿Quieres una segunda mirada a tus campañas?</h2>
+    <p class="lead">En una asesoría 1 a 1 de 60 minutos revisamos tus campañas y tus números, vemos qué está funcionando y qué no, y definimos cómo llegar a tus objetivos con marketing con visión comercial.</p>
+    <div class="row">
+      <div style="flex:1">
+        <ul>
+          <li>Revisamos juntos tus respuestas y tu administrador de anuncios.</li>
+          <li>Definimos qué ajustar, qué esperar y qué apagar.</li>
+          <li>Si todavía no haces publicidad, vemos cómo partir sin perder plata.</li>
+        </ul>
+        {{PRECIO_ASESORIA}}
+        <a class="btn" href="{{CTA_URL}}">Agenda tu asesoría por WhatsApp →</a>
+      </div>
+      <div class="qr">{{QR}}Escanea y escríbeme<br>la palabra ASESORÍA</div>
+    </div>
+    <p class="also"><b>¿Prefieres revisar tus campañas por tu cuenta?</b> MÉTRICAS ($7.900 CLP) es una herramienta de análisis de métricas con una microclase para interpretar tus resultados. Escríbeme la palabra MÉTRICAS por WhatsApp.</p>
+    <div class="contact">
+      <span>WhatsApp <a href="https://wa.me/56953844427">+56 9 5384 4427</a></span>
+      <span><a href="mailto:alexandra@alexittamarketing.com">alexandra@alexittamarketing.com</a></span>
+      <span>Instagram <a href="https://www.instagram.com/alexittamarketing">@alexittamarketing</a></span>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
