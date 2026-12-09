@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mi negocio en una página · alexitta marketing</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Fuente del PDF "Mi negocio en una página". Se convierte a PDF con _fuentes/build.js
+   Tamaño carta (Chile). Los elementos con data-field se vuelven campos rellenables. */
+@page{size:8.5in 11in;margin:0}
+:root{--v:#6300ff;--vd:#4a00c2;--m:#2e0a75;--y:#fcee21;--w:#fff;--ink:#1d0b4a;--soft:#5b5480;--line:#e6e1f5;--tint:#f5f2ff;--v2:#7d2bff}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font:10pt/1.45 "Plus Jakarta Sans",sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;margin:0;line-height:1.08}
+p{margin:0}
+.page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+.xmark{position:absolute}
+.foot{position:absolute;left:.55in;right:.55in;bottom:.32in;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--soft)}
+.foot b{color:var(--v);font-weight:700}
+
+/* ---------- 1. PORTADA ---------- */
+.cover-top{background:var(--v);color:var(--w);height:6.15in;padding:.6in .7in 0;position:relative;overflow:hidden}
+.cover-top .logo{width:1.55in}
+.cover-top .logo svg{width:100%;height:auto;display:block}
+.cover-top .logo path{fill:#fff}
+.cover-top .logo path[fill="#2e0a75"]{fill:var(--y)}
+.tag{display:inline-block;background:var(--m);color:var(--y);font-weight:800;font-size:9pt;letter-spacing:.06em;padding:5px 13px;border-radius:999px}
+.cover-top .tag{margin-top:.75in}
+.cover-top h1{font-size:54pt;color:#fff;max-width:5.2in;margin-top:.22in}
+.cover-top .sub{font-size:13.5pt;color:#efe8ff;max-width:4.6in;margin-top:.2in;line-height:1.45}
+.cover-top .bigx{position:absolute;right:-.35in;bottom:-.55in;width:3.1in;height:auto;fill:var(--y)}
+.cover-top .bigx2{position:absolute;right:2.3in;top:.55in;width:.42in;fill:var(--v2)}
+.cover-bot{padding:.42in .7in 0}
+.cover-bot h2{font-size:19pt;color:var(--m)}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:.18in;margin-top:.2in}
+.how div{border-top:3px solid var(--y);padding-top:.1in}
+.how b{display:block;font:600 22pt/1 Fraunces,serif;color:var(--v);margin-bottom:.06in}
+.how p{font-size:9pt;color:var(--soft)}
+.how strong{display:block;color:var(--m);font-size:10pt;margin-bottom:2px}
+.cover-note{margin-top:.32in;display:flex;gap:.18in}
+.cover-note div{flex:1;background:var(--tint);border-radius:12px;padding:.14in .18in;font-size:9pt;color:var(--soft)}
+.cover-note strong{color:var(--m);display:block;font-size:10pt;margin-bottom:2px}
+
+/* ---------- 2/3. PLANTILLA ---------- */
+.sheet{padding:.42in .5in 0}
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:.2in;padding-bottom:.12in;border-bottom:3px solid var(--v)}
+.shead .ttl{display:flex;align-items:center;gap:.14in}
+.shead .ttl svg{width:.3in;height:auto;fill:var(--v)}
+.shead h1{font-size:21pt;color:var(--m);white-space:nowrap}
+.shead .meta{display:flex;gap:.14in;font-size:8.5pt;font-weight:700;color:var(--m)}
+.shead .meta span{display:flex;align-items:flex-end;gap:5px}
+.shead .meta i{display:block;border-bottom:1px solid #b9b0dc;height:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr 1fr 1fr auto;height:8.6in;gap:.13in;margin-top:.15in}
+.box{border:1.2px solid var(--line);border-radius:12px;padding:.11in .14in .1in;display:flex;flex-direction:column;background:#fff}
+.box.full{grid-column:1/-1}
+.box.hl{background:var(--tint);border-color:var(--tint)}
+.bh{display:flex;align-items:center;gap:7px}
+.n{width:19px;height:19px;border-radius:50%;background:var(--v);color:#fff;font:700 9pt/19px Fraunces,serif;text-align:center;flex:none}
+.bh h3{font-size:12pt;color:var(--m)}
+.hint{font-size:7.6pt;color:var(--soft);margin:3px 0 0 26px;line-height:1.35}
+.area{flex:1;margin-top:5px;position:relative;background:repeating-linear-gradient(to bottom,transparent 0,transparent 21px,#e9e4f7 21px,#e9e4f7 22px);background-position:0 1px;min-height:44px}
+.box.hl .area{background:repeating-linear-gradient(to bottom,transparent 0,transparent 21px,#d9d0f3 21px,#d9d0f3 22px);background-position:0 1px}
+.frase{display:grid;grid-template-columns:auto 1fr auto 1fr;align-items:end;gap:4px 8px;margin-top:6px;font-size:10.5pt;font-weight:600;color:var(--m)}
+.frase .ln{display:block;border-bottom:1px solid #b9b0dc;height:22px;position:relative}
+.frase .wide{grid-column:2/-1}
+.nums{margin-top:5px;display:grid;gap:0}
+.nums div{display:grid;grid-template-columns:1fr 1.05in;align-items:end;gap:8px;font-size:8.6pt;color:var(--ink);border-bottom:1px solid #e9e4f7;padding:4px 0 2px}
+.nums div:last-child{border-bottom:0}
+.nums span{display:block;height:17px;border-bottom:1px solid #b9b0dc;position:relative}
+.prio{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:.12in;margin-top:6px}
+.prio>div{display:flex;flex-direction:column}
+.prio em{font-style:normal;font-weight:800;font-size:8pt;color:var(--v);letter-spacing:.04em}
+.prio .stop em{color:#b03a5b}
+.prio .area{min-height:88px}
+.next{margin-top:.13in;background:var(--m);border-radius:12px;padding:.1in .16in;display:flex;align-items:center;gap:.14in;color:#fff}
+.next b{font:600 12pt Fraunces,serif;color:var(--y);white-space:nowrap}
+.next .ln{flex:1;border-bottom:1px solid #6b4fbf;height:22px;position:relative}
+.next small{font-size:7.6pt;color:#cdbff5;white-space:nowrap}
+
+/* ejemplo: texto escrito a mano */
+.ej .hand{font:500 13.5pt/22px Caveat,cursive;color:var(--v);position:absolute;left:2px;right:2px;top:1px}
+.ej .area .hand{top:2px}
+.ej .nums .hand,.ej .frase .hand,.ej .next .hand,.ej .meta .hand{top:auto;bottom:-3px;font-size:13pt;line-height:1;white-space:nowrap}
+.ej .next .hand{color:var(--y)}
+.ej .shead .meta i{position:relative}
+.stamp{position:absolute;right:.5in;top:.12in;background:var(--y);color:var(--m);font-weight:800;font-size:8pt;letter-spacing:.06em;padding:4px 12px;border-radius:999px}
+
+/* ---------- 4. CIERRE + CTA ---------- */
+.close{padding:.6in .7in 0}
+.close .logo{width:1.25in}
+.close .logo svg{width:100%;height:auto;display:block}
+.close h2{font-size:28pt;color:var(--m);margin-top:.35in;max-width:6in}
+.close .lead{font-size:11pt;color:var(--soft);margin-top:.1in;max-width:6.3in}
+.checks{margin-top:.25in;display:grid;grid-template-columns:1fr 1fr;gap:.14in}
+.checks div{border:1.2px solid var(--line);border-radius:12px;padding:.14in .16in;display:flex;gap:.12in}
+.checks .bx{width:15px;height:15px;border:2px solid var(--v);border-radius:4px;flex:none;margin-top:2px}
+.checks strong{display:block;color:var(--m);font-size:10.5pt;margin-bottom:2px}
+.checks p{font-size:9pt;color:var(--soft)}
+.cta{position:absolute;left:0;right:0;bottom:0;height:5.35in;background:var(--m);color:#efe8ff;padding:.5in .7in 0;overflow:hidden}
+.cta .bigx{position:absolute;right:-.5in;top:-.4in;width:2.4in;fill:var(--v);opacity:.55}
+.cta .word{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:9pt;letter-spacing:.08em;color:var(--y)}
+.cta .word svg{width:8px;fill:var(--y)}
+.cta .word,.cta h2,.cta .lead,.cta .row{position:relative}
+.cta h2{font-size:30pt;color:#fff;margin-top:.1in;max-width:6.6in}
+.cta .lead{font-size:11pt;color:#d9cdfb;margin-top:.12in;max-width:5.1in}
+.cta .row{display:flex;gap:.35in;align-items:flex-end;margin-top:.3in;position:relative}
+.cta ul{margin:0;padding:0;list-style:none;flex:1}
+.cta li{padding-left:20px;position:relative;margin-bottom:6px;font-size:10pt}
+.cta li::before{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:50%;background:var(--y)}
+.price{font:600 24pt Fraunces,serif;color:#fff;margin-top:.12in}
+.price small{font:600 9pt "Plus Jakarta Sans",sans-serif;color:#cdbff5;margin-left:6px}
+.btn{display:inline-block;margin-top:.14in;background:var(--y);color:var(--m);font-weight:800;font-size:11pt;padding:11px 20px;border-radius:999px;text-decoration:none}
+.qr{width:1.45in;text-align:center;font-size:7.5pt;color:#cdbff5}
+.qr svg{width:1.45in;height:1.45in;display:block;border-radius:10px;margin-bottom:6px}
+.cta .contact{position:absolute;left:.7in;right:.7in;bottom:.32in;display:flex;justify-content:space-between;font-size:8pt;color:#b9a9ef;border-top:1px solid #4a2a99;padding-top:.1in}
+.cta .contact a{color:#fff;text-decoration:none;font-weight:700}
+</style>
+</head>
+<body>
+
+<!-- ================= PÁGINA 1 · PORTADA ================= -->
+<section class="page">
+  <div class="cover-top">
+    <div class="logo">{{LOGO}}</div>
+    <span class="tag">MAPA · PLANTILLA GRATIS</span>
+    <h1>Mi negocio en una página</h1>
+    <p class="sub">Ordena en una sola hoja tus objetivos, tus clientes, tu propuesta de valor y tus prioridades comerciales. Para que sepas hacia dónde vas antes de invertir un peso más en marketing.</p>
+    <svg class="bigx2" viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>
+    <svg class="bigx" viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>
+  </div>
+  <div class="cover-bot">
+    <h2>Cómo usarla</h2>
+    <div class="how">
+      <div><b>1</b><strong>Resérvate 30 minutos</strong><p>Sin interrupciones. Con tus números a mano: ventas, clientes e inversión en publicidad.</p></div>
+      <div><b>2</b><strong>Mira el ejemplo</strong><p>En la página 3 hay una plantilla completa de un negocio de servicios, para que veas el nivel de detalle.</p></div>
+      <div><b>3</b><strong>Llena las 8 casillas</strong><p>En orden. Escribe corto y concreto. Si no sabes un dato, déjalo marcado: también es información.</p></div>
+      <div><b>4</b><strong>Revísala con criterio</strong><p>Usa las preguntas de la página 4 y define tu próximo paso para esta semana.</p></div>
+    </div>
+    <div class="cover-note">
+      <div><strong>Puedes llenarla en tu computador</strong>Abre este PDF con Adobe Acrobat Reader, Vista Previa (Mac) o tu navegador y escribe directo en las casillas.</div>
+      <div><strong>O imprimirla</strong>Está en tamaño carta. Imprime la página 2 y tenla a la vista en tu escritorio.</div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Marketing que entiende tu negocio</span><span>alexittamarketing.github.io/adsalexitta</span></div>
+</section>
+
+<!-- ================= PÁGINA 2 · PLANTILLA ================= -->
+<section class="page" id="plantilla">{{SHEET_BLANK}}</section>
+
+<!-- ================= PÁGINA 3 · EJEMPLO ================= -->
+<section class="page ej">{{SHEET_EXAMPLE}}</section>
+
+<!-- ================= PÁGINA 4 · CIERRE + SIGUIENTE NIVEL ================= -->
+<section class="page">
+  <div class="close">
+    <div class="logo">{{LOGO_COLOR}}</div>
+    <h2>Ahora, mírala con criterio</h2>
+    <p class="lead">Una página bien llena no es la que tiene más texto, sino la que te ayuda a decidir. Revisa la tuya con estas cuatro preguntas.</p>
+    <div class="checks">
+      <div><span class="bx"></span><span><strong>¿Tu objetivo tiene un número y una fecha?</strong><p>«Vender más» no se puede revisar. «20 clientes nuevos al 31 de marzo», sí.</p></span></div>
+      <div><span class="bx"></span><span><strong>¿Describiste a tu cliente sin decir «todos»?</strong><p>Si tu cliente ideal es cualquiera, tu mensaje no le habla a nadie.</p></span></div>
+      <div><span class="bx"></span><span><strong>¿Completaste «Mis números hoy»?</strong><p>Si dejaste espacios en blanco, ese es tu primer pendiente. Sin números no sabes qué funciona.</p></span></div>
+      <div><span class="bx"></span><span><strong>¿Tus prioridades apuntan al objetivo?</strong><p>Cada una debería acercarte a la meta de la casilla 2. Si no, cámbiala o déjala para después.</p></span></div>
+    </div>
+  </div>
+  <div class="cta">
+    <svg class="bigx" viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>
+    <span class="word"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>EL SIGUIENTE PASO · MÉTRICAS</span>
+    <h2>¿Tu publicidad está funcionando?</h2>
+    <p class="lead">Ya sabes hacia dónde vas. Ahora necesitas saber si lo que inviertes en anuncios te está acercando a esa meta, o solo está gastando.</p>
+    <div class="row">
+      <div style="flex:1">
+        <ul>
+          <li>Una herramienta de análisis para ordenar las métricas de tus campañas.</li>
+          <li>Una microclase para interpretar los resultados con más criterio.</li>
+          <li>Para que decidas qué mantener, qué ajustar y qué dejar de pagar.</li>
+        </ul>
+        <div class="price">$7.900<small>CLP · herramienta + microclase</small></div>
+        <a class="btn" href="{{CTA_URL}}">Escríbeme MÉTRICAS por WhatsApp →</a>
+      </div>
+      <div class="qr">{{QR}}Escanea y escríbeme<br>la palabra MÉTRICAS</div>
+    </div>
+    <div class="contact">
+      <span>WhatsApp <a href="https://wa.me/56953844427">+56 9 5384 4427</a></span>
+      <span><a href="mailto:alexandra@alexittamarketing.com">alexandra@alexittamarketing.com</a></span>
+      <span>Instagram <a href="https://www.instagram.com/alexittamarketing">@alexittamarketing</a></span>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
