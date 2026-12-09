@@ -6,7 +6,7 @@ const CASILLAS = {
   cliente: { n: 3, t: "Mi cliente ideal", h: "Quién es, qué problema tiene, dónde lo encuentro y qué lo hace decidir." },
   propuesta: { n: 4, t: "Por qué me eligen", h: "Lo que resuelvo mejor que otros y cómo lo puedo demostrar." },
   oferta: { n: 5, t: "Lo que vendo", h: "Mis productos o servicios principales, sus precios y cuál me deja más margen." },
-  canales: { n: 6, t: "Cómo me encuentran hoy", h: "Por dónde llegan mis clientes: recomendación, redes, anuncios, web… ¿Cuál funciona mejor?" },
+  canales: { n: 6, t: "Cómo me encuentran hoy", h: "Por dónde llegan hoy: recomendación, redes, anuncios, web… ¿Cuál funciona mejor? Si no haces publicidad, también vale." },
 };
 
 const NUMEROS = [
@@ -14,7 +14,7 @@ const NUMEROS = [
   ["n_clientes", "Clientes nuevos al mes"],
   ["n_ticket", "Ticket promedio (venta por cliente)"],
   ["n_inversion", "Inversión en publicidad al mes"],
-  ["n_costo", "Costo por cliente nuevo"],
+  ["n_costo", "Costo por cliente (si haces publicidad)"],
 ];
 
 const EJEMPLO = {

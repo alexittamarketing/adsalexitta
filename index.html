@@ -86,7 +86,8 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rg
 /* services */
 .tint{background:var(--tint)}
 .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
-.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.svc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:36px}
+.svc .card{padding:24px 20px}
 .card{background:var(--w);border-radius:20px;padding:26px 24px;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line)}
 .word{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;letter-spacing:.04em;color:var(--v)}
 .card h3{color:var(--m)}
@@ -170,6 +171,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
 footer a{text-decoration:none;font-weight:600}
 .wa{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:25;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22)}
 .wa svg{width:30px;height:30px}
+@media(max-width:1180px){.svc{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.mats{grid-template-columns:repeat(2,minmax(0,1fr))}.links{gap:16px;font-size:14px}}
 @media(max-width:860px){.hero .wrap,.about .wrap,.faq,.contact .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{max-width:13ch}.aud{grid-template-columns:minmax(0,1fr)}.photo{max-width:380px;aspect-ratio:1/1}
 .links{display:none}.menu{display:block}.nav .btn{display:none}
@@ -282,7 +284,7 @@ header.open .links a{padding:12px 0;font-size:17px}}
   <div class="wrap">
     <div class="head">
       <div>
-        <h2>Cuatro formas de trabajar juntas y juntos</h2>
+        <h2>Cinco formas de trabajar juntas y juntos</h2>
         <p class="lead">De la más liviana a la más profunda. Escríbeme la palabra de cada servicio y empezamos la conversación.</p>
       </div>
     </div>
@@ -300,6 +302,13 @@ header.open .links a{padding:12px 0;font-size:17px}}
         <p>Una herramienta de análisis de métricas y una microclase para interpretar los resultados de tus campañas con más criterio.</p>
         <div class="price">$7.900 CLP<small>Herramienta + microclase</small></div>
         <a class="btn btn-v" href="https://wa.me/56953844427?text=M%C3%89TRICAS" target="_blank" rel="noopener">Escríbeme MÉTRICAS</a>
+      </article>
+      <article class="card">
+        <span class="word"><svg class="xi" fill="currentColor"><use href="#x"/></svg>ASESORÍA</span>
+        <h3>Asesoría 1 a 1</h3>
+        <p>Una sesión de 60 minutos para ordenar tu negocio y ver cómo llegar a tus objetivos con marketing con visión comercial, hagas publicidad o no.</p>
+        <div class="price">Por confirmar<small>Sesión de 60 minutos</small></div>
+        <a class="btn btn-v" href="https://wa.me/56953844427?text=ASESOR%C3%8DA" target="_blank" rel="noopener">Escríbeme ASESORÍA</a>
       </article>
       <article class="card">
         <span class="word"><svg class="xi" fill="currentColor"><use href="#x"/></svg>RUTA</span>

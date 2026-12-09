@@ -14,7 +14,9 @@ fs.mkdirSync(TMP, { recursive: true });
 
 const asset = f => fs.readFileSync(path.join(__dirname, "assets", f), "utf8");
 const X = "M381.83 782.89L344.1 816.29V779.2L361.12 764.43L344.1 749.66V711.92L381.83 745.96L426.46 704.86V743.23L402.06 764.43L426.46 785.62V824Z";
-const CTA_URL = "https://wa.me/56953844427?text=" + encodeURIComponent("Hola Alexandra, descargué Mi negocio en una página y quiero MÉTRICAS");
+const CTA_URL = "https://wa.me/56953844427?text=" + encodeURIComponent("Hola Alexandra, descargué Mi negocio en una página y quiero agendar una ASESORÍA 1 a 1");
+// Precio de la asesoría 1 a 1: déjalo vacío para no mostrarlo. Ej: "$00.000"
+const PRECIO_ASESORIA = "";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 function sheet(ej) {
@@ -42,7 +44,7 @@ function sheet(ej) {
       ${box("objetivo")}${box("cliente")}
       ${box("propuesta")}${box("oferta")}
       ${box("canales")}
-      <div class="box"><div class="bh"><span class="n">7</span><h3>Mis números hoy</h3></div><p class="hint">Aproximados del último mes. Si no lo sabes, escribe «no lo sé».</p><div class="nums">${nums}</div></div>
+      <div class="box"><div class="bh"><span class="n">7</span><h3>Mis números hoy</h3></div><p class="hint">Del último mes. Sin publicidad: $0. Sin el dato: «no lo sé».</p><div class="nums">${nums}</div></div>
       <div class="box full"><div class="bh"><span class="n">8</span><h3>Mis prioridades comerciales</h3></div>
         <p class="hint">Tres acciones que te acercan al objetivo de la casilla 2, y lo que vas a dejar de hacer para tener tiempo.</p>
         <div class="prio">
@@ -66,7 +68,8 @@ function sheet(ej) {
     .replaceAll("{{LOGO}}", logo)
     .replaceAll("{{LOGO_COLOR}}", logo)
     .replaceAll("{{X}}", X)
-    .replaceAll("{{QR}}", asset("qr-metricas.svg"))
+    .replaceAll("{{QR}}", asset("qr-asesoria.svg"))
+    .replaceAll("{{PRECIO_ASESORIA}}", PRECIO_ASESORIA ? `<div class="price">${PRECIO_ASESORIA}<small>CLP · 60 minutos</small></div>` : "")
     .replaceAll("{{CTA_URL}}", esc(CTA_URL))
     .replace("{{SHEET_BLANK}}", sheet(null))
     .replace("{{SHEET_EXAMPLE}}", sheet(EJEMPLO));
@@ -106,7 +109,8 @@ function sheet(ej) {
       .replaceAll("{{X}}", X)
       .replaceAll("{{ICON_DL}}", ICON_DL)
       .replaceAll("{{PDF}}", `${slug}.pdf`)
-      .replaceAll("{{CTA_URL}}", esc(CTA_URL));
+      .replaceAll("{{CTA_URL}}", esc(CTA_URL))
+      .replaceAll("{{PRECIO_ASESORIA}}", PRECIO_ASESORIA ? `<div class="price">${PRECIO_ASESORIA}<small>CLP · 60 minutos</small></div>` : "");
     fs.writeFileSync(path.join(OUT, "index.html"), landing);
   }
   console.log("ok", fields.length, "campos,", pages.length, "páginas");

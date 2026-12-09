@@ -88,32 +88,36 @@ p{margin:0}
 .stamp{position:absolute;right:.5in;top:.12in;background:var(--y);color:var(--m);font-weight:800;font-size:8pt;letter-spacing:.06em;padding:4px 12px;border-radius:999px}
 
 /* ---------- 4. CIERRE + CTA ---------- */
-.close{padding:.6in .7in 0}
+.close{padding:.45in .7in 0}
 .close .logo{width:1.25in}
 .close .logo svg{width:100%;height:auto;display:block}
-.close h2{font-size:28pt;color:var(--m);margin-top:.35in;max-width:6in}
+.close h2{font-size:26pt;color:var(--m);margin-top:0;max-width:6.5in}
 .close .lead{font-size:11pt;color:var(--soft);margin-top:.1in;max-width:6.3in}
-.checks{margin-top:.25in;display:grid;grid-template-columns:1fr 1fr;gap:.14in}
-.checks div{border:1.2px solid var(--line);border-radius:12px;padding:.14in .16in;display:flex;gap:.12in}
+.checks{margin-top:.18in;display:grid;grid-template-columns:1fr 1fr;gap:.12in}
+.checks>div{border:1.2px solid var(--line);border-radius:12px;padding:.12in .15in;display:flex;gap:.11in}
 .checks .bx{width:15px;height:15px;border:2px solid var(--v);border-radius:4px;flex:none;margin-top:2px}
 .checks strong{display:block;color:var(--m);font-size:10.5pt;margin-bottom:2px}
-.checks p{font-size:9pt;color:var(--soft)}
-.cta{position:absolute;left:0;right:0;bottom:0;height:5.35in;background:var(--m);color:#efe8ff;padding:.5in .7in 0;overflow:hidden}
+.checks p{font-size:8.6pt;color:var(--soft);line-height:1.4}
+.checks .fix{margin-top:6px;background:var(--tint);border-radius:8px;padding:6px 9px;color:var(--ink)}
+.checks .fix b{color:var(--v);font-size:7.6pt;letter-spacing:.05em;display:block}
+.bridge{margin-top:.14in;display:flex;gap:.14in;align-items:center;border-left:4px solid var(--y);padding:.04in 0 .04in .16in;font-size:9.2pt;color:var(--soft)}
+.bridge strong{color:var(--m)}
+.cta{position:absolute;left:0;right:0;bottom:0;height:4.45in;background:var(--m);color:#efe8ff;padding:.36in .7in 0;overflow:hidden}
 .cta .bigx{position:absolute;right:-.5in;top:-.4in;width:2.4in;fill:var(--v);opacity:.55}
 .cta .word{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:9pt;letter-spacing:.08em;color:var(--y)}
 .cta .word svg{width:8px;fill:var(--y)}
 .cta .word,.cta h2,.cta .lead,.cta .row{position:relative}
-.cta h2{font-size:30pt;color:#fff;margin-top:.1in;max-width:6.6in}
-.cta .lead{font-size:11pt;color:#d9cdfb;margin-top:.12in;max-width:5.1in}
-.cta .row{display:flex;gap:.35in;align-items:flex-end;margin-top:.3in;position:relative}
+.cta h2{font-size:25pt;color:#fff;margin-top:.08in;max-width:6.6in}
+.cta .lead{font-size:10pt;color:#d9cdfb;margin-top:.08in;max-width:5.2in}
+.cta .row{display:flex;gap:.35in;align-items:flex-end;margin-top:.16in;position:relative}
 .cta ul{margin:0;padding:0;list-style:none;flex:1}
-.cta li{padding-left:20px;position:relative;margin-bottom:6px;font-size:10pt}
+.cta li{padding-left:20px;position:relative;margin-bottom:4px;font-size:9.4pt}
 .cta li::before{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:50%;background:var(--y)}
 .price{font:600 24pt Fraunces,serif;color:#fff;margin-top:.12in}
 .price small{font:600 9pt "Plus Jakarta Sans",sans-serif;color:#cdbff5;margin-left:6px}
 .btn{display:inline-block;margin-top:.14in;background:var(--y);color:var(--m);font-weight:800;font-size:11pt;padding:11px 20px;border-radius:999px;text-decoration:none}
-.qr{width:1.45in;text-align:center;font-size:7.5pt;color:#cdbff5}
-.qr svg{width:1.45in;height:1.45in;display:block;border-radius:10px;margin-bottom:6px}
+.qr{width:1.25in;text-align:center;font-size:7.5pt;color:#cdbff5}
+.qr svg{width:1.25in;height:1.25in;display:block;border-radius:10px;margin-bottom:6px}
 .cta .contact{position:absolute;left:.7in;right:.7in;bottom:.32in;display:flex;justify-content:space-between;font-size:8pt;color:#b9a9ef;border-top:1px solid #4a2a99;padding-top:.1in}
 .cta .contact a{color:#fff;text-decoration:none;font-weight:700}
 </style>
@@ -126,14 +130,14 @@ p{margin:0}
     <div class="logo">{{LOGO}}</div>
     <span class="tag">MAPA · PLANTILLA GRATIS</span>
     <h1>Mi negocio en una página</h1>
-    <p class="sub">Ordena en una sola hoja tus objetivos, tus clientes, tu propuesta de valor y tus prioridades comerciales. Para que sepas hacia dónde vas antes de invertir un peso más en marketing.</p>
+    <p class="sub">Ordena en una sola hoja tus objetivos, tus clientes, tu propuesta de valor y tus prioridades comerciales. Para que sepas hacia dónde vas antes de invertir en marketing, ya sea que hagas publicidad o que todavía no te atrevas.</p>
     <svg class="bigx2" viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>
     <svg class="bigx" viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>
   </div>
   <div class="cover-bot">
     <h2>Cómo usarla</h2>
     <div class="how">
-      <div><b>1</b><strong>Resérvate 30 minutos</strong><p>Sin interrupciones. Con tus números a mano: ventas, clientes e inversión en publicidad.</p></div>
+      <div><b>1</b><strong>Resérvate 30 minutos</strong><p>Sin interrupciones. Con tus números a mano: ventas y clientes del último mes. Si no haces publicidad, no importa.</p></div>
       <div><b>2</b><strong>Mira el ejemplo</strong><p>En la página 3 hay una plantilla completa de un negocio de servicios, para que veas el nivel de detalle.</p></div>
       <div><b>3</b><strong>Llena las 8 casillas</strong><p>En orden. Escribe corto y concreto. Si no sabes un dato, déjalo marcado: también es información.</p></div>
       <div><b>4</b><strong>Revísala con criterio</strong><p>Usa las preguntas de la página 4 y define tu próximo paso para esta semana.</p></div>
@@ -155,32 +159,32 @@ p{margin:0}
 <!-- ================= PÁGINA 4 · CIERRE + SIGUIENTE NIVEL ================= -->
 <section class="page">
   <div class="close">
-    <div class="logo">{{LOGO_COLOR}}</div>
     <h2>Ahora, mírala con criterio</h2>
-    <p class="lead">Una página bien llena no es la que tiene más texto, sino la que te ayuda a decidir. Revisa la tuya con estas cuatro preguntas.</p>
+    <p class="lead">Una página bien llena no es la que tiene más texto, sino la que te ayuda a decidir. Revisa la tuya con estas cuatro preguntas, y si algo no te cuadra, así lo ordenas.</p>
     <div class="checks">
-      <div><span class="bx"></span><span><strong>¿Tu objetivo tiene un número y una fecha?</strong><p>«Vender más» no se puede revisar. «20 clientes nuevos al 31 de marzo», sí.</p></span></div>
-      <div><span class="bx"></span><span><strong>¿Describiste a tu cliente sin decir «todos»?</strong><p>Si tu cliente ideal es cualquiera, tu mensaje no le habla a nadie.</p></span></div>
-      <div><span class="bx"></span><span><strong>¿Completaste «Mis números hoy»?</strong><p>Si dejaste espacios en blanco, ese es tu primer pendiente. Sin números no sabes qué funciona.</p></span></div>
-      <div><span class="bx"></span><span><strong>¿Tus prioridades apuntan al objetivo?</strong><p>Cada una debería acercarte a la meta de la casilla 2. Si no, cámbiala o déjala para después.</p></span></div>
+      <div><span class="bx"></span><span><strong>¿Tu objetivo tiene un número y una fecha?</strong><p>«Vender más» no se puede revisar. «20 clientes nuevos al 31 de marzo», sí.</p><p class="fix"><b>CÓMO ORDENARLO</b>Mira cuánto vendiste o cuántos clientes tuviste el último trimestre y súmale algo que de verdad puedas lograr. Ponle fecha.</p></span></div>
+      <div><span class="bx"></span><span><strong>¿Describiste a tu cliente sin decir «todos»?</strong><p>Si tu cliente ideal es cualquiera, tu mensaje no le habla a nadie.</p><p class="fix"><b>CÓMO ORDENARLO</b>Piensa en tus tres mejores clientes. ¿Qué tienen en común? ¿Qué problema tenían cuando llegaron? Esa es tu descripción.</p></span></div>
+      <div><span class="bx"></span><span><strong>¿Completaste «Mis números hoy»?</strong><p>Sin números no sabes qué funciona ni cuánto puedes invertir.</p><p class="fix"><b>CÓMO ORDENARLO</b>Revisa tus boletas, tu cuenta o tu planilla del último mes. Si no haces publicidad, anota $0. Desde hoy, pregunta a cada cliente nuevo cómo te conoció.</p></span></div>
+      <div><span class="bx"></span><span><strong>¿Tus prioridades apuntan al objetivo?</strong><p>Si haces de todo un poco, nada avanza del todo.</p><p class="fix"><b>CÓMO ORDENARLO</b>Por cada prioridad pregúntate: ¿esto me acerca a la meta de la casilla 2? Si no, sácala. Quédate con tres como máximo.</p></span></div>
     </div>
+    <p class="bridge"><span><strong>¿Todavía no haces publicidad porque no sabes por dónde partir, o te da miedo perder plata?</strong> Es buena señal que empieces por aquí. Una campaña funciona cuando el objetivo, el cliente y la oferta están claros, y eso es justo lo que acabas de escribir.</span></p>
   </div>
   <div class="cta">
     <svg class="bigx" viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>
-    <span class="word"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>EL SIGUIENTE PASO · MÉTRICAS</span>
-    <h2>¿Tu publicidad está funcionando?</h2>
-    <p class="lead">Ya sabes hacia dónde vas. Ahora necesitas saber si lo que inviertes en anuncios te está acercando a esa meta, o solo está gastando.</p>
+    <span class="word"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>EL SIGUIENTE PASO · ASESORÍA 1 A 1</span>
+    <h2>Ordenemos tu negocio en 60 minutos</h2>
+    <p class="lead">Una asesoría 1 a 1 para revisar tu página y ver cómo llegar a tus objetivos con marketing con visión comercial. Hagas publicidad o no.</p>
     <div class="row">
       <div style="flex:1">
         <ul>
-          <li>Una herramienta de análisis para ordenar las métricas de tus campañas.</li>
-          <li>Una microclase para interpretar los resultados con más criterio.</li>
-          <li>Para que decidas qué mantener, qué ajustar y qué dejar de pagar.</li>
+          <li>Revisamos tu «Mi negocio en una página» y ajustamos lo que no está claro.</li>
+          <li>Definimos qué hacer primero para acercarte a tu objetivo.</li>
+          <li>Si haces o quieres hacer publicidad, vemos si tiene sentido hoy y cómo partir sin perder plata.</li>
         </ul>
-        <div class="price">$7.900<small>CLP · herramienta + microclase</small></div>
-        <a class="btn" href="{{CTA_URL}}">Escríbeme MÉTRICAS por WhatsApp →</a>
+        {{PRECIO_ASESORIA}}
+        <a class="btn" href="{{CTA_URL}}">Agenda tu asesoría por WhatsApp →</a>
       </div>
-      <div class="qr">{{QR}}Escanea y escríbeme<br>la palabra MÉTRICAS</div>
+      <div class="qr">{{QR}}Escanea y escríbeme<br>la palabra ASESORÍA</div>
     </div>
     <div class="contact">
       <span>WhatsApp <a href="https://wa.me/56953844427">+56 9 5384 4427</a></span>
