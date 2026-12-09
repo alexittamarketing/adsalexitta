@@ -59,15 +59,16 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rg
 .hero .lead{color:#efe8ff;font-size:19px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .tag{display:inline-block;background:var(--m);color:var(--y);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;margin-bottom:22px}
-.stairs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:end;height:420px;position:relative}
-.step{display:flex;flex-direction:column;justify-content:flex-start;gap:4px;padding:16px 14px;border-radius:14px 14px 0 0;text-decoration:none;transition:transform .2s}
+.stairs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:end;height:420px;position:relative}
+.step{display:flex;flex-direction:column;justify-content:flex-start;gap:4px;padding:14px 11px;border-radius:14px 14px 0 0;text-decoration:none;transition:transform .2s}
 .step:hover{transform:translateY(-6px)}
-.step b{font-size:15px;letter-spacing:.02em;font-weight:800}
+.step b{font-size:14px;letter-spacing:.02em;font-weight:800}
 .step span{font-size:13px;line-height:1.35}
-.step em{font-style:normal;font-weight:700;font-size:14px;margin-top:auto;white-space:nowrap}
-.s1{height:38%;background:var(--w);color:var(--m)}
-.s2{height:56%;background:var(--y);color:var(--m)}
-.s3{height:76%;background:#7d2bff;color:var(--w)}
+.step em{font-style:normal;font-weight:700;font-size:13px;margin-top:auto}
+.s1{height:34%;background:var(--w);color:var(--m)}
+.s2{height:48%;background:var(--y);color:var(--m)}
+.s25{height:63%;background:#7d2bff;color:var(--w)}
+.s3{height:79%;background:var(--vd);color:var(--w)}
 .s4{height:94%;background:var(--m);color:var(--w)}
 .s4 em{color:var(--y)}
 .stairs .bigx{position:absolute;right:4%;top:-14%;width:16%;height:auto;filter:drop-shadow(0 6px 0 rgba(46,10,117,.35))}
@@ -180,8 +181,8 @@ header.open .links a{padding:12px 0;font-size:17px}}
 @media(max-width:860px){.stairs{height:auto;grid-template-columns:minmax(0,1fr);gap:8px;align-items:stretch}
 .step{height:auto!important;border-radius:0 14px 14px 0;flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:12px;padding:14px 16px}
 .step span{flex:1 1 140px}.step em{margin:0 0 0 auto}
-.s1{width:70%}.s2{width:80%}.s3{width:90%}.s4{width:100%}.stairs .bigx{display:none}}
-@media(max-width:600px){.svc,.mats,.modes,.proc{grid-template-columns:minmax(0,1fr)}.proc::before{left:26px;right:auto;top:28px;bottom:28px;width:4px;height:auto}.pstep{padding-left:76px;min-height:56px}.dot{position:absolute;left:0;top:0}.facts b{font-size:24px}.s1,.s2,.s3{width:100%}}
+.s1{width:60%}.s2{width:70%}.s25{width:80%}.s3{width:90%}.s4{width:100%}.stairs .bigx{display:none}}
+@media(max-width:600px){.svc,.mats,.modes,.proc{grid-template-columns:minmax(0,1fr)}.proc::before{left:26px;right:auto;top:28px;bottom:28px;width:4px;height:auto}.pstep{padding-left:76px;min-height:56px}.dot{position:absolute;left:0;top:0}.facts b{font-size:24px}.s1,.s2,.s25,.s3{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.step,.clist a{transition:none}.btn:hover,.step:hover,.clist a:hover{transform:none}}
 </style>
 </head>
@@ -225,8 +226,9 @@ header.open .links a{padding:12px 0;font-size:17px}}
     <div class="stairs" aria-label="Escalera de servicios">
       <a class="step s1" href="#servicios"><b>MAPA</b><span>Mi negocio en una página</span><em>Gratis</em></a>
       <a class="step s2" href="#servicios"><b>MÉTRICAS</b><span>¿Tu publicidad está funcionando?</span><em>$7.900</em></a>
+      <a class="step s25" href="#servicios"><b>ASESORÍA</b><span>Sesión 1 a 1 de 60 minutos</span><em>$50.000</em></a>
       <a class="step s3" href="#servicios"><b>RUTA</b><span>Tu estrategia, paso a paso</span><em>Desde $280.000</em></a>
-      <a class="step s4" href="#servicios"><b>EQUIPO</b><span>Crecemos juntos</span><em>Desde $450.000/mes</em></a>
+      <a class="step s4" href="#servicios"><b>EQUIPO</b><span>Crecemos juntos</span><em>Desde $450.000<wbr>/mes</em></a>
       <svg class="bigx" viewBox="344.1 704.9 82.4 119.1" fill="#fcee21" aria-hidden="true"><use href="#x"/></svg>
     </div>
   </div>
