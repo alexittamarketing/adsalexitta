@@ -16,7 +16,7 @@ const asset = f => fs.readFileSync(path.join(__dirname, "assets", f), "utf8");
 const X = "M381.83 782.89L344.1 816.29V779.2L361.12 764.43L344.1 749.66V711.92L381.83 745.96L426.46 704.86V743.23L402.06 764.43L426.46 785.62V824Z";
 const CTA_URL = "https://wa.me/56953844427?text=" + encodeURIComponent("Hola Alexandra, descargué Mi negocio en una página y quiero agendar una ASESORÍA 1 a 1");
 // Precio de la asesoría 1 a 1: déjalo vacío para no mostrarlo. Ej: "$00.000"
-const PRECIO_ASESORIA = "";
+const PRECIO_ASESORIA = "$50.000";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 function sheet(ej) {
