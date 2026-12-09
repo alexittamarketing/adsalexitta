@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cómo interpretar el costo de tus consultas · alexitta marketing</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Fuente del PDF "Cómo interpretar el costo de tus consultas". Se convierte con _fuentes/build.js
+   Tamaño carta. Los elementos con data-field se vuelven campos rellenables. */
+@page{size:8.5in 11in;margin:0}
+:root{--v:#6300ff;--vd:#4a00c2;--m:#2e0a75;--y:#fcee21;--w:#fff;--ink:#1d0b4a;--soft:#5b5480;--line:#e6e1f5;--tint:#f5f2ff;--v2:#7d2bff;--red:#b03a5b}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font:10pt/1.45 "Plus Jakarta Sans",sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;margin:0;line-height:1.08}
+p{margin:0}
+.page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+.foot{position:absolute;left:.55in;right:.55in;bottom:.32in;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--soft)}
+.foot b{color:var(--v);font-weight:700}
+.tag{display:inline-block;background:var(--m);color:var(--y);font-weight:800;font-size:9pt;letter-spacing:.06em;padding:5px 13px;border-radius:999px}
+
+/* ---------- PORTADA ---------- */
+.cover-top{background:var(--v);color:var(--w);height:6.15in;padding:.6in .7in 0;position:relative;overflow:hidden}
+.cover-top .logo{width:1.55in}
+.cover-top .logo svg{width:100%;height:auto;display:block}
+.cover-top .logo path{fill:#fff}
+.cover-top .logo path[fill="#2e0a75"]{fill:var(--y)}
+.cover-top .tag{margin-top:.7in}
+.cover-top h1{font-size:48pt;color:#fff;max-width:5.3in;margin-top:.22in}
+.cover-top .sub{font-size:13pt;color:#efe8ff;max-width:4.75in;margin-top:.2in;line-height:1.45}
+.cover-top .q{position:absolute;right:.55in;bottom:.5in;display:grid;grid-template-columns:repeat(2,.95in);gap:.14in}
+.cover-top .q span{height:.95in;border-radius:16px;display:grid;place-items:center;font:600 40pt Fraunces,serif}
+.cover-top .q span:nth-child(1){background:var(--w);color:var(--m)}
+.cover-top .q span:nth-child(2){background:var(--y);color:var(--m)}
+.cover-top .q span:nth-child(3){background:var(--v2);color:#fff}
+.cover-top .q span:nth-child(4){background:var(--m);color:var(--y)}
+.cover-bot{padding:.4in .7in 0}
+.cover-bot h2{font-size:19pt;color:var(--m)}
+.cover-bot .lead{font-size:10.3pt;color:var(--soft);margin-top:.08in;max-width:6.9in}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:.2in;margin-top:.2in}
+.how div{border-top:3px solid var(--y);padding-top:.1in}
+.how b{display:block;font:600 22pt/1 Fraunces,serif;color:var(--v);margin-bottom:.06in}
+.how p{font-size:9pt;color:var(--soft)}
+.how strong{display:block;color:var(--m);font-size:10pt;margin-bottom:2px}
+.cover-note{margin-top:.26in;background:var(--tint);border-radius:12px;padding:.13in .18in;font-size:9pt;color:var(--soft)}
+.cover-note strong{color:var(--m)}
+
+/* ---------- PÁGINAS DE PREGUNTA ---------- */
+.qpage{padding:.45in .55in 0}
+.qhead{display:flex;align-items:center;justify-content:space-between;padding-bottom:.1in;border-bottom:3px solid var(--v)}
+.qhead .t{display:flex;align-items:center;gap:.12in;font:600 12.5pt Fraunces,serif;color:var(--m)}
+.qhead .t svg{width:.2in;fill:var(--v)}
+.qhead small{font-size:8pt;font-weight:800;letter-spacing:.06em;color:var(--v)}
+.qtitle{display:grid;grid-template-columns:.85in 1fr;gap:.2in;align-items:center;margin-top:.24in}
+.num{width:.85in;height:.85in;border-radius:16px;display:grid;place-items:center;font:600 38pt Fraunces,serif}
+.n1{background:var(--v);color:#fff}.n2{background:var(--y);color:var(--m)}.n3{background:var(--v2);color:#fff}.n4{background:var(--m);color:var(--y)}
+.qtitle small{display:block;font-size:8pt;font-weight:800;letter-spacing:.07em;color:var(--v);margin-bottom:4px}
+.qtitle h2{font-size:24pt;color:var(--m)}
+.why{margin-top:.2in;font-size:10.6pt;line-height:1.5;color:var(--ink);padding-left:.16in;border-left:4px solid var(--y)}
+.why b{color:var(--m)}
+.cols{display:grid;grid-template-columns:1.08fr 1fr;gap:.18in;margin-top:.2in}
+.box{border-radius:12px;padding:.13in .16in}
+.how2{background:var(--tint)}
+.lbl{display:block;font-size:7.8pt;font-weight:800;letter-spacing:.07em;color:var(--v);margin-bottom:5px}
+.how2 ol{margin:0;padding-left:17px;font-size:9.2pt}
+.how2 li{margin-bottom:4px}
+.how2 li::marker{font-weight:800;color:var(--v)}
+.formula{margin-top:7px;background:#fff;border-radius:8px;padding:6px 10px;font-size:8.8pt;font-weight:700;color:var(--m);border:1.2px solid var(--line)}
+.err{border:1.2px solid #f0d3dc;background:#fff8fa}
+.err .lbl{color:var(--red)}
+.err p,.rec p{font-size:9pt;line-height:1.45}
+.rec{margin-top:.13in;background:var(--m);color:#efe8ff}
+.rec .lbl{color:var(--y)}
+.ej{margin-top:.18in;border:1.4px dashed #cfc6ee;border-radius:12px;padding:.1in .16in}
+.ej .hand{font:500 14pt/1.25 Caveat,cursive;color:var(--v);display:block}
+.mine{margin-top:.18in;border:1.4px solid var(--line);border-radius:12px;padding:.12in .16in .1in}
+.mine h3{font-size:13pt;color:var(--m);margin-bottom:.06in}
+.fields{display:grid;grid-template-columns:repeat(2,1fr);gap:.06in .24in;margin-bottom:.06in}
+.fields div{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:end;font-size:9pt;font-weight:600;color:var(--m)}
+.ln{display:block;border-bottom:1px solid #b9b0dc;height:21px}
+.area{position:relative;background:repeating-linear-gradient(to bottom,transparent 0,transparent 21px,#e2dcf5 21px,#e2dcf5 22px);background-position:0 1px}
+
+/* ---------- DIAGNÓSTICO ---------- */
+.dec{padding:.45in .55in 0}
+.dec h2{font-size:25pt;color:var(--m);margin-top:.22in}
+.dec .lead{font-size:10.4pt;color:var(--soft);margin-top:.08in;max-width:6.9in}
+.order{margin-top:.18in;display:grid;gap:.1in}
+.order>div{display:grid;grid-template-columns:.55in 1.85in 1fr;gap:.16in;align-items:center;border:1.2px solid var(--line);border-radius:12px;padding:.1in .14in}
+.order .num{width:.55in;height:.55in;border-radius:12px;font-size:22pt}
+.order h3{font-size:11.5pt;color:var(--m)}
+.order h3 small{display:block;font:700 7.6pt "Plus Jakarta Sans",sans-serif;letter-spacing:.06em;color:var(--v);margin-bottom:2px}
+.order p{font-size:8.9pt;color:var(--ink);line-height:1.4}
+.order p b{color:var(--red)}
+.key{margin-top:.16in;background:var(--y);border-radius:12px;padding:.13in .18in;font-size:10pt;color:var(--m)}
+.key b{font-family:Fraunces,serif;font-size:11.5pt}
+.next{margin-top:.16in;background:var(--m);border-radius:14px;padding:.17in .22in;color:#efe8ff}
+.next h3{font-size:15pt;color:var(--y)}
+.next .row{display:grid;grid-template-columns:2.1in 1fr;align-items:end;gap:.12in;margin-top:.1in;font-size:9.3pt;font-weight:600}
+.next .ln{border-color:#6b4fbf;height:22px}
+
+/* ---------- CIERRE + CTA ---------- */
+.cta{position:absolute;inset:0;background:var(--m);color:#efe8ff;padding:.6in .7in 0;overflow:hidden}
+.cta .logo{width:1.4in}
+.cta .logo svg{width:100%;height:auto;display:block}
+.cta .logo path{fill:#fff}
+.cta .logo path[fill="#2e0a75"]{fill:var(--y)}
+.cta .bigx{position:absolute;right:-.6in;top:2.1in;width:3in;fill:var(--v);opacity:.55}
+.cta .word{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:9pt;letter-spacing:.08em;color:var(--y);margin-top:.7in}
+.cta .word svg{width:8px;fill:var(--y)}
+.cta .word,.cta h2,.cta .lead,.cta .row,.cta .also{position:relative}
+.cta h2{font-size:34pt;color:#fff;margin-top:.12in;max-width:6in}
+.cta .lead{font-size:11.5pt;color:#d9cdfb;margin-top:.16in;max-width:5.4in}
+.cta .row{display:flex;gap:.4in;align-items:flex-end;margin-top:.36in}
+.cta ul{margin:0;padding:0;list-style:none}
+.cta li{padding-left:20px;position:relative;margin-bottom:7px;font-size:10.5pt}
+.cta li::before{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:50%;background:var(--y)}
+.price{font:600 30pt Fraunces,serif;color:#fff;margin-top:.18in}
+.price small{font:600 9.5pt "Plus Jakarta Sans",sans-serif;color:#cdbff5;margin-left:6px}
+.btn{display:inline-block;margin-top:.16in;background:var(--y);color:var(--m);font-weight:800;font-size:11.5pt;padding:12px 22px;border-radius:999px;text-decoration:none}
+.qr{width:1.4in;text-align:center;font-size:7.5pt;color:#cdbff5;flex:none}
+.qr svg{width:1.4in;height:1.4in;display:block;border-radius:10px;margin-bottom:6px}
+.also{margin-top:.5in;border-top:1px solid #4a2a99;padding-top:.18in;font-size:9.5pt;color:#cdbff5;max-width:6.4in}
+.also b{color:#fff}
+.cta .contact{position:absolute;left:.7in;right:.7in;bottom:.32in;display:flex;justify-content:space-between;font-size:8pt;color:#b9a9ef;border-top:1px solid #4a2a99;padding-top:.1in}
+.cta .contact a{color:#fff;text-decoration:none;font-weight:700}
+
+/* portada amarilla (pilar Decisiones con datos) */
+.cover-top.am{background:var(--y);color:var(--m);height:5.85in}
+.cover-top.am h1{font-size:44pt}
+.cover-top.am .tag{margin-top:.6in}
+.cover-top.am .logo path{fill:var(--v)}
+.cover-top.am .logo path[fill="#2e0a75"]{fill:var(--m)}
+.cover-top.am h1{color:var(--m);font-size:44pt}
+.cover-top.am .sub{color:var(--m)}
+.cover-top.am .q span:nth-child(2){background:var(--v);color:#fff}
+.chain{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:7px}
+.chain span{background:#fff;border:1.2px solid var(--line);border-radius:999px;padding:3px 9px;font-size:8.3pt;font-weight:700;color:var(--m)}
+.chain i{font-style:normal;color:var(--v);font-weight:800}
+.calc{position:absolute;right:.55in;bottom:.55in;width:2.35in;background:#fff;border-radius:16px;padding:.18in .2in;box-shadow:0 10px 0 var(--m);color:var(--m)}
+.calc div{display:flex;justify-content:space-between;font-size:9.5pt;padding:5px 0;border-bottom:1px dashed #cfc6ee}
+.calc div b{font-weight:800}
+.calc .tot{border:0;margin-top:4px;font:600 17pt Fraunces,serif;color:var(--v)}
+.calc small{display:block;font-size:7.5pt;font-weight:800;letter-spacing:.06em;color:var(--v);margin-bottom:4px}
+.order .dot{width:.42in;height:.42in;border-radius:50%;margin:0 auto}
+.g{background:#2bb673}.a{background:#f5b301}.r{background:#d64545}
+.order>div.sem{grid-template-columns:.55in 2.1in 1fr}
+</style>
+</head>
+<body>
+<section class="page">
+  <div class="cover-top am">
+    <div class="logo">{{LOGO}}</div>
+    <span class="tag">GUÍA GRATIS · DECISIONES CON DATOS</span>
+    <h1>Cómo interpretar el costo de tus consultas</h1>
+    <p class="sub">Cuánto te cuesta cada conversación con un cliente potencial, cuánto puedes pagar por ella y qué hacer cuando sube.</p>
+    <div class="calc" aria-hidden="true"><small>TU COSTO POR CONSULTA</small><div>Inversión en anuncios<b>$150.000</b></div><div>Consultas reales<b>÷ 50</b></div><div class="tot">= $3.000<span style="font:700 9pt 'Plus Jakarta Sans';color:var(--soft);align-self:center">¿está bien?</span></div></div>
+  </div>
+  <div class="cover-bot">
+    <h2>Un costo por consulta no es caro ni barato por sí solo</h2>
+    <p class="lead">«Me está saliendo a $3.000 la consulta, ¿está bien?» Es una de las preguntas más comunes en publicidad, y la respuesta siempre es: depende. Depende de cuánto te deja un cliente, de cuántas consultas necesitas para cerrar una venta y de la calidad de quienes te escriben. En esta guía aprendes a calcularlo bien, a ponerle un techo y a leerlo con criterio.</p>
+    <div class="how">
+      <div><b>1</b><strong>Ten a mano tus números</strong><p>Lo que invertiste en anuncios y tus consultas de las últimas semanas, aunque estén en WhatsApp.</p></div>
+      <div><b>2</b><strong>Sigue los cuatro pasos</strong><p>Cada uno trae un método, el error más común, mi recomendación y un ejemplo.</p></div>
+      <div><b>3</b><strong>Usa el semáforo</strong><p>En la página 6 ves si tu costo está bien y qué hacer en cada caso.</p></div>
+    </div>
+    <p class="cover-note"><strong>¿Todavía no haces publicidad?</strong> Con el paso 2 puedes calcular cuánto podrías pagar por consulta antes de invertir el primer peso. Puedes escribir directo en este PDF o imprimirlo.</p>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Marketing que entiende tu negocio</span><span>alexittamarketing.github.io/adsalexitta</span></div>
+</section>
+<section class="page">
+  <div class="qpage">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Cómo interpretar el costo de tus consultas</span><small>PASO 1 DE 4</small></div>
+    <div class="qtitle"><div class="num n1">1</div><div><small>CALCULARLO BIEN</small><h2>¿Cuánto te cuesta realmente cada consulta?</h2></div></div>
+    <p class="why">El panel de anuncios te muestra un «costo por resultado», pero ese resultado puede ser una conversación que nadie respondió, un formulario con datos falsos o alguien que escribió «hola» y desapareció. <b>Tu costo por consulta real se calcula con las consultas que de verdad recibiste, no solo con lo que cuenta la plataforma.</b></p>
+    <div class="cols">
+      <div class="box how2"><span class="lbl">CÓMO HACERLO</span><ol><li>Define qué es una consulta para tu negocio: alguien que preguntó por un producto, un precio o una hora, no solo un «hola».</li><li>Suma lo que invertiste en anuncios en el período. Solo la inversión en medios: honorarios y otros costos se miran aparte.</li><li>Cuenta las consultas reales que llegaron desde esos anuncios.</li><li>Divide la inversión por las consultas reales.</li></ol><p class="formula">Inversión en anuncios ÷ consultas reales = costo real por consulta</p></div>
+      <div>
+        <div class="box err"><span class="lbl">EL ERROR MÁS COMÚN</span><p>Comparar tu costo con el de otro negocio o con un «promedio del rubro». El costo por consulta depende de tu ciudad, tu oferta y tu precio: una consulta por un servicio de $500.000 puede valer diez veces más que una por un producto de $15.000.</p></div>
+        <div class="box rec"><span class="lbl">MI RECOMENDACIÓN</span><p>Calcula siempre dos números: el que reporta la plataforma y el tuyo real. La diferencia entre ambos te dice cuántas consultas vacías están entrando y si tu medición está bien hecha.</p></div>
+      </div>
+    </div>
+    <div class="ej"><span class="lbl">EJEMPLO</span><span class="hand">Meta: 80 conversaciones a $1.875. Con una pregunta concreta, solo 50. Mi costo real: $150.000 ÷ 50 = $3.000 por consulta.</span></div>
+    <div class="mine"><h3>Mis números</h3>
+      <div class="fields"><div>Inversión en anuncios<span class="ln" data-field="p1_inversion"></span></div><div>Consultas según la plataforma<span class="ln" data-field="p1_plataforma"></span></div><div>Consultas reales<span class="ln" data-field="p1_reales"></span></div><div>Costo real por consulta<span class="ln" data-field="p1_costo"></span></div></div>
+      <div class="area" style="height:154px" data-field="p1_notas" data-multi="1"></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía de Decisiones con datos</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+<section class="page">
+  <div class="qpage">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Cómo interpretar el costo de tus consultas</span><small>PASO 2 DE 4</small></div>
+    <div class="qtitle"><div class="num n2">2</div><div><small>TU TECHO</small><h2>¿Cuánto puedes pagar por una consulta sin perder plata?</h2></div></div>
+    <p class="why">Un costo por consulta depende de dos cosas: cuántas consultas necesitas para cerrar una venta y cuánto te deja esa venta. <b>Con esos dos números calculas tu techo, y desde ahí cualquier costo deja de ser una sensación y pasa a ser una decisión.</b></p>
+    <div class="cols">
+      <div class="box how2"><span class="lbl">CÓMO HACERLO</span><ol><li>Anota lo máximo que puedes pagar por un cliente nuevo. Si usaste la guía «Cuatro preguntas para ordenar tu negocio», ya lo tienes.</li><li>Calcula tu tasa de cierre: de cada 10 consultas, ¿cuántas terminan comprando?</li><li>Multiplica ambos números. Ese es tu costo máximo por consulta.</li><li>Compáralo con tu costo real del paso 1.</li></ol><p class="formula">Máximo por cliente × tasa de cierre = máximo por consulta</p></div>
+      <div>
+        <div class="box err"><span class="lbl">EL ERROR MÁS COMÚN</span><p>Bajar el presupuesto porque «la consulta está cara», cuando el problema real es que se cierran pocas. Si pasas de cerrar 1 a cerrar 2 de cada 10 consultas, puedes pagar el doble por consulta con la misma rentabilidad.</p></div>
+        <div class="box rec"><span class="lbl">MI RECOMENDACIÓN</span><p>Trabaja los dos lados de la ecuación. Bajar el costo por consulta tiene un límite; mejorar cómo respondes, haces seguimiento y cierras muchas veces no lo tiene, y suele ser más barato que cualquier ajuste de campaña.</p></div>
+      </div>
+    </div>
+    <div class="ej"><span class="lbl">EJEMPLO</span><span class="hand">Puedo pagar hasta $20.000 por cliente. Cierro 2 de cada 10 consultas. Mi techo: $20.000 × 0,2 = $4.000 por consulta. Hoy pago $3.000: estoy dentro.</span></div>
+    <div class="mine"><h3>Mis números</h3>
+      <div class="fields"><div>Máximo por cliente<span class="ln" data-field="p2_maximo"></span></div><div>Tasa de cierre<span class="ln" data-field="p2_cierre"></span></div><div>Máximo por consulta<span class="ln" data-field="p2_techo"></span></div><div>Mi costo real (paso 1)<span class="ln" data-field="p2_real"></span></div></div>
+      <div class="area" style="height:154px" data-field="p2_notas" data-multi="1"></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía de Decisiones con datos</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+<section class="page">
+  <div class="qpage">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Cómo interpretar el costo de tus consultas</span><small>PASO 3 DE 4</small></div>
+    <div class="qtitle"><div class="num n3">3</div><div><small>CALIDAD Y CANTIDAD</small><h2>¿Estás pagando por consultas o por clientes posibles?</h2></div></div>
+    <p class="why">Bajar el costo por consulta es fácil: basta con simplificar el formulario o mostrar el anuncio a más gente. Pero muchas veces también baja la calidad. <b>Una consulta barata sin intención de compra te cuesta plata y, además, el tiempo de quien la responde.</b></p>
+    <div class="cols">
+      <div class="box how2"><span class="lbl">CÓMO HACERLO</span><ol><li>Durante dos semanas, clasifica cada consulta: buena (tiene la necesidad y puede comprar), dudosa o no sirve (fuera de tu precio, de tu zona o con datos falsos).</li><li>Cuenta cuántas fueron buenas.</li><li>Divide tu inversión por las consultas buenas.</li><li>Mira de qué anuncio o canal vienen las buenas.</li></ol><p class="formula">Inversión ÷ consultas buenas = costo por consulta buena</p></div>
+      <div>
+        <div class="box err"><span class="lbl">EL ERROR MÁS COMÚN</span><p>Optimizar solo por el costo más bajo. Los formularios que se llenan con un toque suelen traer más consultas y más baratas, pero muchas no contestan después. Un paso más, como una pregunta o un rango de precio, puede subir el costo y mejorar el resultado.</p></div>
+        <div class="box rec"><span class="lbl">MI RECOMENDACIÓN</span><p>Filtra antes de pagar: muestra un precio «desde» en el anuncio, di a quién atiendes y dónde, y agrega una pregunta que te ayude a calificar. Menos consultas, pero mejores, suelen significar más ventas con el mismo presupuesto.</p></div>
+      </div>
+    </div>
+    <div class="ej"><span class="lbl">EJEMPLO</span><span class="hand">60 consultas: 24 buenas, 20 dudosas y 16 no servían. Pago $2.500 por consulta, pero $6.250 por consulta buena. Agrego «desde $45.000» al anuncio.</span></div>
+    <div class="mine"><h3>Mis números</h3>
+      <div class="fields"><div>Consultas totales<span class="ln" data-field="p3_total"></span></div><div>Consultas buenas<span class="ln" data-field="p3_buenas"></span></div><div>Costo por consulta buena<span class="ln" data-field="p3_costo"></span></div><div>De dónde vienen las buenas<span class="ln" data-field="p3_origen"></span></div></div>
+      <div class="area" style="height:154px" data-field="p3_notas" data-multi="1"></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía de Decisiones con datos</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+<section class="page">
+  <div class="qpage">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Cómo interpretar el costo de tus consultas</span><small>PASO 4 DE 4</small></div>
+    <div class="qtitle"><div class="num n4">4</div><div><small>LA TENDENCIA</small><h2>¿Tu costo está subiendo? Entiende por qué antes de actuar</h2></div></div>
+    <p class="why">El costo por consulta cambia todos los días, y mirarlo día a día solo genera ansiedad y malas decisiones. <b>Lo que importa es la tendencia semanal y entender qué la mueve</b>, porque cada causa tiene una solución distinta.</p>
+    <div class="cols">
+      <div class="box how2"><span class="lbl">CÓMO HACERLO</span><ol><li>Anota tu costo real por consulta semana a semana, al menos cuatro semanas.</li><li>Si sube, revisa la frecuencia: ¿las mismas personas ven tu anuncio muchas veces?</li><li>Revisa la fecha: Cyber, Navidad o tu temporada alta encarecen los anuncios para todos.</li><li>Revisa si cambiaste algo: público, presupuesto, anuncio u oferta.</li></ol><div class="chain"><span>Frecuencia alta</span><i>→</i><span>anuncio cansado</span></div><div class="chain"><span>Temporada alta</span><i>→</i><span>más competencia</span></div><div class="chain"><span>Cambio tuyo</span><i>→</i><span>vuelve a aprender</span></div></div>
+      <div>
+        <div class="box err"><span class="lbl">EL ERROR MÁS COMÚN</span><p>Reaccionar a un mal día subiendo o bajando el presupuesto, o cambiando todo a la vez. Así nunca sabes qué funcionó y qué no.</p></div>
+        <div class="box rec"><span class="lbl">MI RECOMENDACIÓN</span><p>Revísalo una vez a la semana, siempre el mismo día. Si el anuncio está cansado, renueva la pieza antes de cambiar el público. Si es temporada alta, ajusta tu expectativa o tu calendario. Y cambia una sola cosa a la vez.</p></div>
+      </div>
+    </div>
+    <div class="ej"><span class="lbl">EJEMPLO</span><span class="hand">Semana 1: $2.400 · 2: $2.600 · 3: $3.300 · 4: $3.900. La frecuencia pasó de 1,8 a 4,2: llevo un mes con el mismo anuncio. Toca cambiar la pieza.</span></div>
+    <div class="mine"><h3>Mis números</h3>
+      <div class="fields"><div>Semana 1<span class="ln" data-field="p4_s1"></span></div><div>Semana 2<span class="ln" data-field="p4_s2"></span></div><div>Semana 3<span class="ln" data-field="p4_s3"></span></div><div>Semana 4<span class="ln" data-field="p4_s4"></span></div></div>
+      <div class="area" style="height:154px" data-field="p4_notas" data-multi="1"></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía de Decisiones con datos</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+<section class="page">
+  <div class="dec">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Cómo interpretar el costo de tus consultas</span><small>TU SEMÁFORO</small></div>
+    <h2>¿Tu costo por consulta está bien?</h2>
+    <p class="lead">Compara tu costo real (paso 1) con tu techo (paso 2) y mira la calidad de tus consultas (paso 3). Busca la situación que se parece a la tuya.</p>
+    <div class="order">
+      <div class="sem"><div class="dot g"></div><h3><small>BAJO TU TECHO</small>Y con consultas buenas</h3><p><b>Está funcionando.</b> Si puedes atender más clientes, sube el presupuesto de a poco y revisa cada semana que el costo no se dispare.</p></div>
+      <div class="sem"><div class="dot a"></div><h3><small>BAJO TU TECHO</small>Pero muchas consultas no sirven</h3><p><b>El costo te engaña.</b> Filtra mejor desde el anuncio y decide con el costo por consulta buena, no con el promedio.</p></div>
+      <div class="sem"><div class="dot a"></div><h3><small>SOBRE TU TECHO</small>Pero cierras pocas ventas</h3><p>Antes de tocar la campaña, <b>mejora tu respuesta y tu seguimiento.</b> Cerrar más sube tu techo sin gastar un peso extra en anuncios.</p></div>
+      <div class="sem"><div class="dot r"></div><h3><small>SOBRE TU TECHO</small>Y cierras bien</h3><p>El problema está en <b>la campaña o la oferta.</b> Revisa anuncio, público y propuesta. Si no baja en unas semanas, pausa y replantea.</p></div>
+    </div>
+    <p class="key"><b>Un buen costo por consulta no es el más bajo: es el que tu negocio puede pagar y que trae personas con las que puedes cerrar una venta.</b> Si todavía no haces publicidad, ya tienes tu techo para evaluar tu primera campaña desde el día uno.</p>
+    <div class="next">
+      <h3>Mi decisión</h3>
+      <div class="row"><span>Mi color hoy</span><span class="ln" data-field="color"></span></div>
+      <div class="row"><span>Lo que voy a hacer</span><span class="ln" data-field="accion"></span></div>
+      <div class="row"><span>Cuándo lo reviso</span><span class="ln" data-field="revision"></span></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía de Decisiones con datos</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+<!-- ================= 7 · SIGUIENTE PASO ================= -->
+<section class="page">
+  <div class="cta">
+    <div class="logo">{{LOGO}}</div>
+    <svg class="bigx" viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>
+    <span class="word"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>EL SIGUIENTE PASO · ASESORÍA 1 A 1</span>
+    <h2>¿Quieres saber si estás pagando de más por tus consultas?</h2>
+    <p class="lead">En una asesoría 1 a 1 de 60 minutos revisamos tus números, calculamos tu techo y vemos si conviene bajar el costo o mejorar el cierre, con marketing con visión comercial.</p>
+    <div class="row">
+      <div style="flex:1">
+        <ul>
+          <li>Revisamos tu costo real, tu techo y la calidad de tus consultas.</li>
+          <li>Vemos si el ajuste está en la campaña, en la oferta o en cómo respondes.</li>
+          <li>Si todavía no haces publicidad, definimos cuánto podrías pagar por consulta antes de partir.</li>
+        </ul>
+        {{PRECIO_ASESORIA}}
+        <a class="btn" href="{{CTA_URL}}">Agenda tu asesoría por WhatsApp →</a>
+      </div>
+      <div class="qr">{{QR}}Escanea y escríbeme<br>la palabra ASESORÍA</div>
+    </div>
+    <p class="also"><b>¿Prefieres revisar tus campañas por tu cuenta?</b> MÉTRICAS ($7.900 CLP) es una herramienta de análisis de métricas con una microclase para interpretar tus resultados. Escríbeme la palabra MÉTRICAS por WhatsApp.</p>
+    <div class="contact">
+      <span>WhatsApp <a href="https://wa.me/56953844427">+56 9 5384 4427</a></span>
+      <span><a href="mailto:alexandra@alexittamarketing.com">alexandra@alexittamarketing.com</a></span>
+      <span>Instagram <a href="https://www.instagram.com/alexittamarketing">@alexittamarketing</a></span>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
