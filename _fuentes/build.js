@@ -73,6 +73,7 @@ function sheet(ej) {
     .replaceAll("{{X}}", X)
     .replaceAll("{{QR}}", asset("qr-asesoria.svg"))
     .replaceAll("{{QR_RUTA}}", asset("qr-ruta.svg"))
+    .replaceAll("{{QR_EQUIPO}}", asset("qr-equipo.svg"))
     .replaceAll("{{PRECIO_ASESORIA}}", PRECIO_ASESORIA ? `<div class="price">${PRECIO_ASESORIA}<small>CLP · 60 minutos</small></div>` : "")
     .replaceAll("{{CTA_URL}}", esc(CTA_URL))
     .replace("{{SHEET_BLANK}}", () => sheet(null))
