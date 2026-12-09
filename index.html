@@ -86,7 +86,8 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rg
 /* services */
 .tint{background:var(--tint)}
 .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
-.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.svc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:36px}
+.svc .card{padding:24px 20px}
 .card{background:var(--w);border-radius:20px;padding:26px 24px;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line)}
 .word{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;letter-spacing:.04em;color:var(--v)}
 .card h3{color:var(--m)}
@@ -170,6 +171,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
 footer a{text-decoration:none;font-weight:600}
 .wa{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:25;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22)}
 .wa svg{width:30px;height:30px}
+@media(max-width:1180px){.svc{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.mats{grid-template-columns:repeat(2,minmax(0,1fr))}.links{gap:16px;font-size:14px}}
 @media(max-width:860px){.hero .wrap,.about .wrap,.faq,.contact .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{max-width:13ch}.aud{grid-template-columns:minmax(0,1fr)}.photo{max-width:380px;aspect-ratio:1/1}
 .links{display:none}.menu{display:block}.nav .btn{display:none}
@@ -282,7 +284,7 @@ header.open .links a{padding:12px 0;font-size:17px}}
   <div class="wrap">
     <div class="head">
       <div>
-        <h2>Cuatro formas de trabajar juntas y juntos</h2>
+        <h2>Cinco formas de trabajar juntas y juntos</h2>
         <p class="lead">De la más liviana a la más profunda. Escríbeme la palabra de cada servicio y empezamos la conversación.</p>
       </div>
     </div>
@@ -300,6 +302,13 @@ header.open .links a{padding:12px 0;font-size:17px}}
         <p>Una herramienta de análisis de métricas y una microclase para interpretar los resultados de tus campañas con más criterio.</p>
         <div class="price">$7.900 CLP<small>Herramienta + microclase</small></div>
         <a class="btn btn-v" href="https://wa.me/56953844427?text=M%C3%89TRICAS" target="_blank" rel="noopener">Escríbeme MÉTRICAS</a>
+      </article>
+      <article class="card">
+        <span class="word"><svg class="xi" fill="currentColor"><use href="#x"/></svg>ASESORÍA</span>
+        <h3>Asesoría 1 a 1</h3>
+        <p>Una sesión de 60 minutos para ordenar tu negocio y ver cómo llegar a tus objetivos con marketing con visión comercial, hagas publicidad o no.</p>
+        <div class="price">$50.000 CLP<small>Sesión de 60 minutos</small></div>
+        <a class="btn btn-v" href="https://wa.me/56953844427?text=ASESOR%C3%8DA" target="_blank" rel="noopener">Escríbeme ASESORÍA</a>
       </article>
       <article class="card">
         <span class="word"><svg class="xi" fill="currentColor"><use href="#x"/></svg>RUTA</span>
@@ -385,11 +394,13 @@ header.open .links a{padding:12px 0;font-size:17px}}
    - pilar: uno de los cuatro pilares de contenido
    - archivo: link al PDF (Google Drive, Dropbox o el archivo
      subido junto a esta página, ej. "guias/mapa.pdf").
+   - landing: carpeta de la página de descarga del material
+     (ej. "materiales/mi-negocio-en-una-pagina/"). Si existe, el botón lleva ahí.
      Si lo dejas vacío y tiene "palabra", el botón abre WhatsApp
      con esa palabra. Si no tiene ninguna, sale "Próximamente".
    ========================================================= */
 const MATERIALES = [
-  {titulo:"Mi negocio en una página", descripcion:"Ordena en una hoja tus objetivos, tus clientes, tu propuesta de valor y tus prioridades comerciales.", formato:"Plantilla", pilar:"Dirección para el negocio", archivo:"", palabra:"MAPA"},
+  {titulo:"Mi negocio en una página", descripcion:"Ordena en una hoja tus objetivos, tus clientes, tu propuesta de valor y tus prioridades comerciales.", formato:"Plantilla", pilar:"Dirección para el negocio", archivo:"", landing:"materiales/mi-negocio-en-una-pagina/", palabra:"MAPA"},
   {titulo:"Cuatro preguntas para ordenar tu negocio", descripcion:"Responde estas preguntas antes de elegir tu próxima acción de marketing.", formato:"Guía PDF", pilar:"Dirección para el negocio", archivo:""},
   {titulo:"Cuatro preguntas para entender una campaña", descripcion:"Qué mirar en tus resultados para saber si tu publicidad está funcionando y por qué.", formato:"Guía PDF", pilar:"Decisiones con datos", archivo:""},
   {titulo:"Cómo interpretar el costo de tus consultas", descripcion:"Aprende a leer cuánto te cuesta cada conversación con un cliente potencial.", formato:"Guía PDF", pilar:"Decisiones con datos", archivo:""},
@@ -409,7 +420,8 @@ const drawMats = () => {
   mats.innerHTML = list.length ? list.map(m => {
     const c = "c" + Math.max(0, PILARES.indexOf(m.pilar));
     let cta = `<span class="soon">Próximamente</span>`;
-    if (m.archivo) cta = `<a class="btn btn-v" href="${esc(m.archivo)}" target="_blank" rel="noopener" download>Descargar gratis</a>`;
+    if (m.landing) cta = `<a class="btn btn-v" href="${esc(m.landing)}">Descárgala gratis</a>`;
+    else if (m.archivo) cta = `<a class="btn btn-v" href="${esc(m.archivo)}" target="_blank" rel="noopener" download>Descargar gratis</a>`;
     else if (m.palabra) cta = `<a class="btn btn-v" href="${WA + encodeURIComponent(m.palabra)}" target="_blank" rel="noopener">Pídela gratis: ${esc(m.palabra)}</a>`;
     return `<article class="mat"><div class="cover ${c}"><svg class="cx" viewBox="344.1 704.9 82.4 119.1" fill="${c==="c1"?"#6300ff":"#fcee21"}" aria-hidden="true"><use href="#x"/></svg><small>${esc(m.formato)}</small><b>${esc(m.titulo)}</b></div><div class="body"><span class="meta">${esc(m.pilar)}</span><p>${esc(m.descripcion)}</p>${cta}</div></article>`;
   }).join("") : `<p class="empty">Pronto habrá materiales en este tema.</p>`;
