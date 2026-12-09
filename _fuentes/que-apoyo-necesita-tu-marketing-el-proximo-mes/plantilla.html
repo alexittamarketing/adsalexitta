@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Qué apoyo necesita tu marketing el próximo mes · alexitta marketing</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Fuente del PDF "Qué contiene una hoja de ruta de 90 días". Se convierte con _fuentes/build.js
+   Tamaño carta. Los elementos con data-field se vuelven campos rellenables. */
+@page{size:8.5in 11in;margin:0}
+:root{--v:#6300ff;--vd:#4a00c2;--m:#2e0a75;--y:#fcee21;--w:#fff;--ink:#1d0b4a;--soft:#5b5480;--line:#e6e1f5;--tint:#f5f2ff;--v2:#7d2bff;--red:#b03a5b}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font:10pt/1.45 "Plus Jakarta Sans",sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;margin:0;line-height:1.08}
+p{margin:0}
+.page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+.foot{position:absolute;left:.55in;right:.55in;bottom:.32in;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--soft)}
+.foot b{color:var(--v);font-weight:700}
+.tag{display:inline-block;background:var(--m);color:var(--y);font-weight:800;font-size:9pt;letter-spacing:.06em;padding:5px 13px;border-radius:999px}
+
+/* ---------- PORTADA ---------- */
+.cover-top{background:var(--v);color:var(--w);height:6.15in;padding:.6in .7in 0;position:relative;overflow:hidden}
+.cover-top .logo{width:1.55in}
+.cover-top .logo svg{width:100%;height:auto;display:block}
+.cover-top .logo path{fill:#fff}
+.cover-top .logo path[fill="#2e0a75"]{fill:var(--y)}
+.cover-top .tag{margin-top:.7in}
+.cover-top h1{font-size:48pt;color:#fff;max-width:5.3in;margin-top:.22in}
+.cover-top .sub{font-size:13pt;color:#efe8ff;max-width:4.75in;margin-top:.2in;line-height:1.45}
+.cover-top .q{position:absolute;right:.55in;bottom:.5in;display:grid;grid-template-columns:repeat(2,.95in);gap:.14in}
+.cover-top .q span{height:.95in;border-radius:16px;display:grid;place-items:center;font:600 40pt Fraunces,serif}
+.cover-top .q span:nth-child(1){background:var(--w);color:var(--m)}
+.cover-top .q span:nth-child(2){background:var(--y);color:var(--m)}
+.cover-top .q span:nth-child(3){background:var(--v2);color:#fff}
+.cover-top .q span:nth-child(4){background:var(--m);color:var(--y)}
+.cover-bot{padding:.4in .7in 0}
+.cover-bot h2{font-size:19pt;color:var(--m)}
+.cover-bot .lead{font-size:10.3pt;color:var(--soft);margin-top:.08in;max-width:6.9in}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:.2in;margin-top:.2in}
+.how div{border-top:3px solid var(--y);padding-top:.1in}
+.how b{display:block;font:600 22pt/1 Fraunces,serif;color:var(--v);margin-bottom:.06in}
+.how p{font-size:9pt;color:var(--soft)}
+.how strong{display:block;color:var(--m);font-size:10pt;margin-bottom:2px}
+.cover-note{margin-top:.26in;background:var(--tint);border-radius:12px;padding:.13in .18in;font-size:9pt;color:var(--soft)}
+.cover-note strong{color:var(--m)}
+
+/* ---------- PÁGINAS DE PREGUNTA ---------- */
+.qpage{padding:.45in .55in 0}
+.qhead{display:flex;align-items:center;justify-content:space-between;padding-bottom:.1in;border-bottom:3px solid var(--v)}
+.qhead .t{display:flex;align-items:center;gap:.12in;font:600 12.5pt Fraunces,serif;color:var(--m)}
+.qhead .t svg{width:.2in;fill:var(--v)}
+.qhead small{font-size:8pt;font-weight:800;letter-spacing:.06em;color:var(--v)}
+.qtitle{display:grid;grid-template-columns:.85in 1fr;gap:.2in;align-items:center;margin-top:.24in}
+.num{width:.85in;height:.85in;border-radius:16px;display:grid;place-items:center;font:600 38pt Fraunces,serif}
+.n1{background:var(--v);color:#fff}.n2{background:var(--y);color:var(--m)}.n3{background:var(--v2);color:#fff}.n4{background:var(--m);color:var(--y)}
+.qtitle small{display:block;font-size:8pt;font-weight:800;letter-spacing:.07em;color:var(--v);margin-bottom:4px}
+.qtitle h2{font-size:24pt;color:var(--m)}
+.why{margin-top:.2in;font-size:10.6pt;line-height:1.5;color:var(--ink);padding-left:.16in;border-left:4px solid var(--y)}
+.why b{color:var(--m)}
+.cols{display:grid;grid-template-columns:1.08fr 1fr;gap:.18in;margin-top:.2in}
+.box{border-radius:12px;padding:.13in .16in}
+.how2{background:var(--tint)}
+.lbl{display:block;font-size:7.8pt;font-weight:800;letter-spacing:.07em;color:var(--v);margin-bottom:5px}
+.how2 ol{margin:0;padding-left:17px;font-size:9.2pt}
+.how2 li{margin-bottom:4px}
+.how2 li::marker{font-weight:800;color:var(--v)}
+.formula{margin-top:7px;background:#fff;border-radius:8px;padding:6px 10px;font-size:8.8pt;font-weight:700;color:var(--m);border:1.2px solid var(--line)}
+.err{border:1.2px solid #f0d3dc;background:#fff8fa}
+.err .lbl{color:var(--red)}
+.err p,.rec p{font-size:9pt;line-height:1.45}
+.rec{margin-top:.13in;background:var(--m);color:#efe8ff}
+.rec .lbl{color:var(--y)}
+.ej{margin-top:.18in;border:1.4px dashed #cfc6ee;border-radius:12px;padding:.1in .16in}
+.ej .hand{font:500 14pt/1.25 Caveat,cursive;color:var(--v);display:block}
+.mine{margin-top:.18in;border:1.4px solid var(--line);border-radius:12px;padding:.12in .16in .1in}
+.mine h3{font-size:13pt;color:var(--m);margin-bottom:.06in}
+.fields{display:grid;grid-template-columns:repeat(2,1fr);gap:.06in .24in;margin-bottom:.06in}
+.fields div{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:end;font-size:9pt;font-weight:600;color:var(--m)}
+.ln{display:block;border-bottom:1px solid #b9b0dc;height:21px}
+.area{position:relative;background:repeating-linear-gradient(to bottom,transparent 0,transparent 21px,#e2dcf5 21px,#e2dcf5 22px);background-position:0 1px}
+
+/* ---------- DIAGNÓSTICO ---------- */
+.dec{padding:.45in .55in 0}
+.dec h2{font-size:25pt;color:var(--m);margin-top:.22in}
+.dec .lead{font-size:10.4pt;color:var(--soft);margin-top:.08in;max-width:6.9in}
+.order{margin-top:.18in;display:grid;gap:.1in}
+.order>div{display:grid;grid-template-columns:.55in 1.85in 1fr;gap:.16in;align-items:center;border:1.2px solid var(--line);border-radius:12px;padding:.1in .14in}
+.order .num{width:.55in;height:.55in;border-radius:12px;font-size:22pt}
+.order h3{font-size:11.5pt;color:var(--m)}
+.order h3 small{display:block;font:700 7.6pt "Plus Jakarta Sans",sans-serif;letter-spacing:.06em;color:var(--v);margin-bottom:2px}
+.order p{font-size:8.9pt;color:var(--ink);line-height:1.4}
+.order p b{color:var(--red)}
+.key{margin-top:.16in;background:var(--y);border-radius:12px;padding:.13in .18in;font-size:10pt;color:var(--m)}
+.key b{font-family:Fraunces,serif;font-size:11.5pt}
+.next{margin-top:.16in;background:var(--m);border-radius:14px;padding:.17in .22in;color:#efe8ff}
+.next h3{font-size:15pt;color:var(--y)}
+.next .row{display:grid;grid-template-columns:2.1in 1fr;align-items:end;gap:.12in;margin-top:.1in;font-size:9.3pt;font-weight:600}
+.next .ln{border-color:#6b4fbf;height:22px}
+
+/* ---------- CIERRE + CTA ---------- */
+.cta{position:absolute;inset:0;background:var(--m);color:#efe8ff;padding:.6in .7in 0;overflow:hidden}
+.cta .logo{width:1.4in}
+.cta .logo svg{width:100%;height:auto;display:block}
+.cta .logo path{fill:#fff}
+.cta .logo path[fill="#2e0a75"]{fill:var(--y)}
+.cta .bigx{position:absolute;right:-.6in;top:2.1in;width:3in;fill:var(--v);opacity:.55}
+.cta .word{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:9pt;letter-spacing:.08em;color:var(--y);margin-top:.7in}
+.cta .word svg{width:8px;fill:var(--y)}
+.cta .word,.cta h2,.cta .lead,.cta .row,.cta .also{position:relative}
+.cta h2{font-size:34pt;color:#fff;margin-top:.12in;max-width:6in}
+.cta .lead{font-size:11.5pt;color:#d9cdfb;margin-top:.16in;max-width:5.4in}
+.cta .row{display:flex;gap:.4in;align-items:flex-end;margin-top:.36in}
+.cta ul{margin:0;padding:0;list-style:none}
+.cta li{padding-left:20px;position:relative;margin-bottom:7px;font-size:10.5pt}
+.cta li::before{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:50%;background:var(--y)}
+.price{font:600 30pt Fraunces,serif;color:#fff;margin-top:.18in}
+.price small{font:600 9.5pt "Plus Jakarta Sans",sans-serif;color:#cdbff5;margin-left:6px}
+.btn{display:inline-block;margin-top:.16in;background:var(--y);color:var(--m);font-weight:800;font-size:11.5pt;padding:12px 22px;border-radius:999px;text-decoration:none}
+.qr{width:1.4in;text-align:center;font-size:7.5pt;color:#cdbff5;flex:none}
+.qr svg{width:1.4in;height:1.4in;display:block;border-radius:10px;margin-bottom:6px}
+.also{margin-top:.5in;border-top:1px solid #4a2a99;padding-top:.18in;font-size:9.5pt;color:#cdbff5;max-width:6.4in}
+.also b{color:#fff}
+.cta .contact{position:absolute;left:.7in;right:.7in;bottom:.32in;display:flex;justify-content:space-between;font-size:8pt;color:#b9a9ef;border-top:1px solid #4a2a99;padding-top:.1in}
+.cta .contact a{color:#fff;text-decoration:none;font-weight:700}
+
+/* portada amarilla (pilar Decisiones con datos) */
+.cover-top.am{background:var(--y);color:var(--m);height:5.85in}
+.cover-top.am h1{font-size:44pt}
+.cover-top.am .tag{margin-top:.6in}
+.cover-top.am .logo path{fill:var(--v)}
+.cover-top.am .logo path[fill="#2e0a75"]{fill:var(--m)}
+.cover-top.am h1{color:var(--m);font-size:44pt}
+.cover-top.am .sub{color:var(--m)}
+.cover-top.am .q span:nth-child(2){background:var(--v);color:#fff}
+.chain{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:7px}
+.chain span{background:#fff;border:1.2px solid var(--line);border-radius:999px;padding:3px 9px;font-size:8.3pt;font-weight:700;color:var(--m)}
+.chain i{font-style:normal;color:var(--v);font-weight:800}
+.cover-top.mo{background:var(--m);height:5.85in}
+.cover-top.mo h1{font-size:44pt;max-width:4.6in}
+.cover-top.mo .tag{background:var(--y);color:var(--m);margin-top:.6in}
+.tl{position:absolute;right:.55in;bottom:.6in;width:2.5in;display:grid;gap:.1in}
+.tl div{border-radius:10px;padding:.09in .14in;font-weight:800;font-size:9pt;letter-spacing:.05em}
+.tl div:nth-child(1){background:#fff;color:var(--m);width:55%}
+.tl div:nth-child(2){background:var(--y);color:var(--m);width:78%}
+.tl div:nth-child(3){background:var(--v2);color:#fff;width:100%}
+.tl small{display:block;font-weight:600;letter-spacing:0;font-size:8pt;opacity:.85}
+/* página 2 */
+.reasons{display:grid;grid-template-columns:1fr 1fr;gap:.12in;margin-top:.18in}
+.reasons div{border:1.2px solid var(--line);border-radius:12px;padding:.12in .15in}
+.reasons b{display:block;font:600 12pt Fraunces,serif;color:var(--m);margin-bottom:3px}
+.reasons p{font-size:9pt;color:var(--soft)}
+.vs{width:100%;border-collapse:separate;border-spacing:0;margin-top:.14in;border:1.2px solid var(--line);border-radius:12px;overflow:hidden}
+.vs th{font:600 12pt Fraunces,serif;text-align:left;padding:.1in .15in;background:var(--tint);color:var(--m)}
+.vs th:last-child{background:var(--m);color:var(--y)}
+.vs td{font-size:9.2pt;padding:.08in .15in;border-top:1px solid var(--line);vertical-align:top;background:#fff;border-radius:0}
+.vs td:first-child{color:var(--soft);font-weight:500;width:50%}
+.vs td:last-child{color:var(--ink);font-weight:600;border:0;border-top:1px solid var(--line)}
+/* piezas */
+.pz{display:grid;grid-template-columns:.62in 1fr;gap:.16in;margin-top:.3in;padding-bottom:.3in;border-bottom:1px dashed #cfc6ee}
+.pz:last-of-type{border-bottom:0}
+.pz .num{width:.62in;height:.62in;border-radius:13px;font-size:26pt}
+.pz h2{font-size:18pt;color:var(--m)}
+.pz .what{font-size:10pt;margin-top:5px}
+.pz .c2{display:grid;grid-template-columns:1fr 1fr;gap:.12in;margin-top:.08in}
+.pz .c2 div{border-radius:10px;padding:.11in .14in;font-size:9.2pt;line-height:1.45}
+.pz .imp{background:var(--tint)}
+.pz .flag{background:#fff8fa;border:1.2px solid #f0d3dc}
+.pz .flag .lbl{color:var(--red)}
+.pz .mine2{display:grid;grid-template-columns:auto 1.5in auto 1fr;gap:8px;align-items:end;margin-top:.14in;font-size:8.8pt;font-weight:700;color:var(--m)}
+.n5{background:#7d2bff;color:#fff}.n6{background:var(--y);color:var(--m)}
+.score{margin-top:.18in;display:grid;gap:.1in}
+.score>div{display:grid;grid-template-columns:1.1in 1fr;gap:.16in;align-items:center;border-radius:12px;padding:.13in .16in;border:1.2px solid var(--line)}
+.score b{font:600 20pt Fraunces,serif;color:var(--v)}
+.score h3{font-size:12.5pt;color:var(--m);margin-bottom:2px}
+.score p{font-size:9.2pt;color:var(--soft)}
+.limit{margin-top:.18in;background:var(--m);color:#efe8ff;border-radius:14px;padding:.18in .22in;font-size:9.8pt;line-height:1.5}
+.limit h3{color:var(--y);font-size:15pt;margin-bottom:.06in}
+.limit b{color:#fff}
+
+/* ---------- material 6 ---------- */
+.cover-top.pe{background:var(--v);height:5.85in}
+.cover-top.pe h1{font-size:36pt;max-width:4.6in}
+.cover-top.pe .sub{max-width:4.5in;font-size:10.5pt}
+.cover-top.pe .tag{background:var(--y);color:var(--m);margin-top:.6in}
+.roles{position:absolute;right:.55in;bottom:.6in;width:2.35in;display:grid;gap:.1in}
+.roles div{border-radius:12px;padding:.1in .15in;font-weight:800;font-size:10pt;letter-spacing:.06em}
+.roles small{display:block;font-weight:600;letter-spacing:0;font-size:8pt;opacity:.85}
+.roles div:nth-child(1){background:var(--y);color:var(--m)}
+.roles div:nth-child(2){background:#fff;color:var(--m);margin-left:.3in}
+.roles div:nth-child(3){background:var(--m);color:var(--y)}
+.jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:.13in;margin-top:.3in}
+.jobs>div{border-radius:14px;padding:.2in .18in;border:1.2px solid var(--line)}
+.jobs .k{font-size:8pt;font-weight:800;letter-spacing:.07em;color:var(--v)}
+.jobs h3{font-size:18pt;color:var(--m);margin:.03in 0 .05in}
+.jobs p{font-size:9.6pt;line-height:1.5;color:var(--ink)}
+.jobs .no{margin-top:.09in;padding-top:.08in;border-top:1px dashed #e3c6d1;font-size:8.7pt;color:var(--soft)}
+.jobs .no b{color:var(--red)}
+.jobs>div:nth-child(1){background:#fffbd6;border-color:#f3e47a}
+.jobs>div:nth-child(2){background:var(--tint)}
+.jobs>div:nth-child(3){background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.14in;margin-top:.28in}
+.two .box{padding:.18in .2in}.two .box p{font-size:9.8pt;line-height:1.55}
+.ej2{margin-top:.26in;border:1.4px dashed #cfc6ee;border-radius:12px;padding:.16in .2in;font-size:9.8pt;line-height:1.55}
+.ej2 .lbl{margin-bottom:3px}
+.grid3{width:100%;border-collapse:separate;border-spacing:0;margin-top:.14in;border:1.2px solid var(--line);border-radius:12px;overflow:hidden;font-size:9pt}
+.grid3 th{background:var(--m);color:var(--y);text-align:left;padding:.08in .12in;font-size:8pt;letter-spacing:.06em}
+.grid3 td{padding:.07in .12in;border-top:1px solid var(--line);vertical-align:bottom;height:.34in}
+.grid3 td:first-child{font:600 12pt Fraunces,serif;color:var(--m);width:1.05in;vertical-align:middle}
+.grid3 td small{display:block;font:500 7.8pt "Plus Jakarta Sans",sans-serif;color:var(--soft)}
+.qs{margin-top:.16in;display:grid;gap:.11in}
+.qs>div{display:grid;grid-template-columns:.42in 1fr;gap:.13in;border:1.2px solid var(--line);border-radius:12px;padding:.11in .14in}
+.qs .num{width:.42in;height:.42in;border-radius:10px;font-size:17pt}
+.qs h3{font-size:12pt;color:var(--m)}
+.qs p{font-size:8.9pt;color:var(--soft);margin-top:2px}
+.qs p b{color:var(--m)}
+.qs .fl{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:end;margin-top:.05in;font-size:8.6pt;font-weight:700;color:var(--m)}
+.sup{margin-top:.22in;display:grid;gap:.15in}
+.sup>div{display:grid;grid-template-columns:.5in 1.55in 1fr 1fr;gap:.12in;border:1.2px solid var(--line);border-radius:12px;padding:.16in .15in;align-items:start}
+.sup .num{width:.5in;height:.5in;border-radius:11px;font-size:20pt}
+.sup h3{font-size:13.5pt;color:var(--m);line-height:1.15}
+.sup h3 small{display:block;font:500 8pt "Plus Jakarta Sans",sans-serif;color:var(--soft);margin-top:3px;line-height:1.35}
+.sup p{font-size:9.2pt;line-height:1.48}
+.sup .r .lbl{color:var(--red)}
+.chk{margin-top:.2in;columns:2;column-gap:.25in;font-size:10pt;padding:0}
+.chk li{list-style:none;break-inside:avoid;padding-left:.27in;position:relative;margin-bottom:.12in}
+.chk li::before{content:"";position:absolute;left:0;top:1px;width:12px;height:12px;border:1.6px solid var(--v);border-radius:3px}
+.dbox{margin-top:.26in;background:var(--m);border-radius:14px;padding:.16in .22in;color:#efe8ff}
+.dbox h3{font-size:15pt;color:var(--y)}
+.dbox .g{display:grid;grid-template-columns:1fr 1fr;gap:.13in .25in;margin-top:.08in}
+.dbox .g div{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:end;font-size:9pt;font-weight:600}
+.dbox .ln{border-color:#6b4fbf;height:22px}
+.dbox .full{grid-column:1/3}
+</style>
+</head>
+<body>
+<section class="page">
+  <div class="cover-top pe">
+    <div class="logo">{{LOGO}}</div>
+    <span class="tag">GUÍA GRATIS · LAS PERSONAS DETRÁS DEL NEGOCIO</span>
+    <h1>Qué apoyo necesita tu marketing el próximo mes</h1>
+    <p class="sub">Antes de contratar a alguien, o de seguir haciéndolo todo tú, define qué tipo de ayuda te falta de verdad. Según tus horas reales, no según las que te gustaría tener.</p>
+    <div class="roles" aria-hidden="true"><div>DECIDIR<small>Qué se hace y qué no</small></div><div>HACER<small>Contenido, anuncios, respuestas</small></div><div>MEDIR<small>Qué funcionó y qué se ajusta</small></div></div>
+  </div>
+  <div class="cover-bot">
+    <h2>Más manos no siempre es la respuesta</h2>
+    <p class="lead">Cuando el marketing no avanza, lo primero que pensamos es «necesito a alguien que me ayude». Pero muchas veces lo que falta no son manos, sino alguien que decida o alguien que mire los números. Esta guía te ayuda a ver qué parte del trabajo está quedando sin dueño y qué apoyo calza con tu negocio el próximo mes.</p>
+    <div class="how">
+      <div><b>1</b><strong>Separa los tres trabajos</strong><p>Decidir, hacer y medir. En la página 2 ves por qué conviene mirarlos por separado.</p></div>
+      <div><b>2</b><strong>Mira tu mes real</strong><p>Quién hace qué hoy, cuántas horas hay de verdad y qué solo puedes hacer tú.</p></div>
+      <div><b>3</b><strong>Elige el apoyo</strong><p>Cuatro tipos de ayuda, cuándo sirve cada una, y tu decisión por escrito.</p></div>
+    </div>
+    <p class="cover-note"><strong>¿Todavía no haces marketing ni publicidad?</strong> Esta guía te sirve igual: te ayuda a ver si puedes partir por tu cuenta o qué ayuda necesitas para no partir a ciegas. Puedes escribir directo en este PDF o imprimirlo.</p>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Marketing que entiende tu negocio</span><span>alexittamarketing.github.io/adsalexitta</span></div>
+</section>
+
+<section class="page">
+  <div class="dec">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Qué apoyo necesita tu marketing el próximo mes</span><small>ANTES DE BUSCAR AYUDA</small></div>
+    <h2>Tu marketing no es un trabajo, son tres</h2>
+    <p class="lead">Cuando dices «tengo que hacer marketing», en realidad hablas de tres trabajos distintos, que piden habilidades distintas. Un negocio puede tener los tres cubiertos por una sola persona, o tener a tres personas y aun así dejar uno sin dueño.</p>
+    <div class="jobs">
+      <div><span class="k">TRABAJO 1</span><h3>Decidir</h3><p>A quién le hablas, qué oferta empujas este mes, cuánto inviertes, qué canales usas y, sobre todo, qué dejas de hacer.</p><p class="no"><b>Si nadie lo hace:</b> se publica mucho, pero cada cosa apunta a un lado distinto.</p></div>
+      <div><span class="k">TRABAJO 2</span><h3>Hacer</h3><p>Crear contenido, armar y publicar anuncios, responder mensajes, actualizar la página, preparar promociones.</p><p class="no"><b>Si nadie lo hace:</b> las buenas decisiones se quedan en la cabeza o en un cuaderno.</p></div>
+      <div><span class="k">TRABAJO 3</span><h3>Medir</h3><p>Mirar los números cada semana, cruzarlos con las ventas, sacar conclusiones y llevarlas de vuelta a las decisiones.</p><p class="no"><b>Si nadie lo hace:</b> se repite lo mismo cada mes sin saber si funciona.</p></div>
+    </div>
+    <div class="two">
+      <div class="box err"><span class="lbl">EL ERROR MÁS COMÚN</span><p>Contratar a alguien para <b>hacer</b> cuando lo que falta es <b>decidir</b> o <b>medir</b>. La persona cumple: publica, diseña, sube anuncios. Pero como nadie definió hacia dónde ir ni mira si sirve, a los tres meses hay más actividad y las mismas ventas. Y la conclusión equivocada es «el marketing no funciona en mi rubro».</p></div>
+      <div class="box rec" style="margin-top:0"><span class="lbl">LO QUE TE RECOMIENDO</span><p>Antes de buscar manos, asegúrate de que alguien tenga a cargo decidir y medir, aunque sea con una hora fija a la semana. Decidir es lo último que conviene delegar por completo: puedes recibir ayuda para hacerlo mejor, pero las decisiones de tu negocio necesitan tu mirada.</p></div>
+    </div>
+    <div class="ej2"><span class="lbl">UN EJEMPLO</span>Un centro de estética contrató a una persona para publicar tres veces por semana. Tres meses después tenía más seguidores y las mismas reservas. Faltaba decidir qué servicio empujar ese mes (el de mejor margen) y mirar de dónde llegaban las reservas. Con las mismas horas de esa persona, pero con un foco y una revisión semanal, el resultado cambió.</div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía · Las personas detrás del negocio</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+
+<section class="page">
+  <div class="dec">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Qué apoyo necesita tu marketing el próximo mes</span><small>PASO 1 · TU MES REAL</small></div>
+    <h2>¿Quién hace qué hoy, y con cuántas horas?</h2>
+    <p class="lead">Completa la tabla con lo que pasa hoy, no con lo que debería pasar. Si un trabajo no lo hace nadie, escribe «nadie»: es el dato más importante de esta página.</p>
+    <table class="grid3">
+      <tr><th>TRABAJO</th><th>¿QUIÉN LO HACE HOY?</th><th>HORAS REALES A LA SEMANA</th><th>¿SE HACE BIEN? (SÍ / A MEDIAS / NO)</th></tr>
+      <tr><td>Decidir<small>foco, oferta, inversión</small></td><td><span class="ln" data-field="decidir_quien"></span></td><td><span class="ln" data-field="decidir_horas"></span></td><td><span class="ln" data-field="decidir_bien"></span></td></tr>
+      <tr><td>Hacer<small>contenido, anuncios, mensajes</small></td><td><span class="ln" data-field="hacer_quien"></span></td><td><span class="ln" data-field="hacer_horas"></span></td><td><span class="ln" data-field="hacer_bien"></span></td></tr>
+      <tr><td>Medir<small>números, conclusiones</small></td><td><span class="ln" data-field="medir_quien"></span></td><td><span class="ln" data-field="medir_horas"></span></td><td><span class="ln" data-field="medir_bien"></span></td></tr>
+    </table>
+    <div class="qs">
+      <div><div class="num n1">1</div><div><h3>¿Cuántas horas le diste de verdad al marketing en las últimas cuatro semanas?</h3><p>No las que planeaste. <b>Mi recomendación:</b> revisa tu calendario o tu memoria semana a semana. Si el promedio real es 2 horas, no armes un mes que necesita 10: arma uno que funcione con 2, o busca apoyo para la diferencia.</p><div class="fl"><span>Promedio real por semana</span><span class="ln" data-field="horas_reales"></span></div></div></div>
+      <div><div class="num n2">2</div><div><h3>¿Qué partes solo puedes hacer tú?</h3><p>Normalmente son tres: decidir el foco del negocio, poner tu voz y tu criterio (lo que hace que te elijan a ti) y cerrar ventas. <b>El error:</b> pasar horas en tareas que otra persona haría igual o mejor, y no tener tiempo para estas.</p><div class="fl"><span>Lo que solo yo puedo hacer</span><span class="ln" data-field="solo_yo"></span></div></div></div>
+      <div><div class="num n3">3</div><div><h3>¿Cuánto te cuesta hacerlo todo tú?</h3><p>Piensa en qué más podrías hacer con esas horas: atender, vender, crear un servicio nuevo. <b>Un ejemplo:</b> si una hora tuya atendiendo deja $40.000, las seis horas semanales que pasas editando videos te cuestan bastante más de lo que crees. No siempre conviene delegar, pero sí conviene saberlo.</p><div class="fl"><span>Lo que dejo de hacer por hacer marketing</span><span class="ln" data-field="costo_hora"></span></div></div></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía · Las personas detrás del negocio</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+
+<section class="page">
+  <div class="dec">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Qué apoyo necesita tu marketing el próximo mes</span><small>PASO 2 · TIPOS DE APOYO</small></div>
+    <h2>Cuatro formas de tener apoyo, y cuándo sirve cada una</h2>
+    <p class="lead">Ninguna es mejor que otra en general. La que te conviene depende de qué trabajo está sin dueño (página 3) y de cuántas horas y presupuesto tienes.</p>
+    <div class="sup">
+      <div><div class="num n1">1</div><h3>Tú, con dirección clara<small>Lo haces tú, con una guía o una asesoría puntual para decidir bien.</small></h3><p><span class="lbl">CUÁNDO SIRVE</span>Tienes horas y ganas de hacerlo, pero te falta criterio para saber qué priorizar. Es el mejor punto de partida si todavía no haces publicidad.</p><p class="r"><span class="lbl">RIESGO Y SEÑAL DE QUE NO ALCANZA</span>El día a día se come las horas. Si llevas dos meses posponiendo lo mismo, ya no alcanza.</p></div>
+      <div><div class="num n2">2</div><h3>Alguien de tu equipo<small>Una persona interna asume parte del marketing.</small></h3><p><span class="lbl">CUÁNDO SIRVE</span>Hay alguien con tiempo asignado (no «cuando pueda») y afinidad con el tema, y tú sigues decidiendo.</p><p class="r"><span class="lbl">RIESGO Y SEÑAL DE QUE NO ALCANZA</span>Se suma a su trabajo y queda al final del día. Si hace mucho, pero no sabe qué es lo importante, le falta dirección.</p></div>
+      <div><div class="num n3">3</div><h3>Un proveedor por tarea<small>Diseño, video, fotografía o anuncios, por encargo.</small></h3><p><span class="lbl">CUÁNDO SIRVE</span>Sabes exactamente qué pedir y para qué. Es eficiente para piezas puntuales y de calidad.</p><p class="r"><span class="lbl">RIESGO Y SEÑAL DE QUE NO ALCANZA</span>Ejecuta lo que pides, aunque esté mal pedido. Si tienes varios proveedores y nadie mira el resultado total, falta quien coordine.</p></div>
+      <div><div class="num n4">4</div><h3>Acompañamiento estratégico mensual<small>Alguien que decide contigo, coordina la ejecución y mide.</small></h3><p><span class="lbl">CUÁNDO SIRVE</span>El marketing ya mueve una inversión importante, hay varias piezas en juego y necesitas los tres trabajos cubiertos con criterio.</p><p class="r"><span class="lbl">RIESGO Y SEÑAL DE QUE ES MOMENTO</span>Delegar y desentenderte: nadie conoce tu negocio como tú. Es momento cuando la plata invertida ya justifica que alguien la mire cada semana.</p></div>
+    </div>
+    <div class="ej2"><span class="lbl">CÓMO LEERLO</span>Si en la página 3 el trabajo sin dueño es <b>hacer</b>, suele bastar con la opción 2 o 3. Si es <b>decidir</b> o <b>medir</b>, sumar manos no lo resuelve: necesitas la opción 1 o la 4, según tus horas y tu inversión.</div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía · Las personas detrás del negocio</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+
+<section class="page">
+  <div class="dec">
+    <div class="qhead"><span class="t"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>Qué apoyo necesita tu marketing el próximo mes</span><small>PASO 3 · TU DECISIÓN</small></div>
+    <h2>¿Necesitas más apoyo del que tienes?</h2>
+    <p class="lead">Marca las frases que describen tu último mes. No es un examen: es para ver con honestidad dónde estás.</p>
+    <ul class="chk">
+      <li>Hay tareas de marketing que vengo posponiendo hace semanas.</li>
+      <li>Publico o invierto, pero nadie revisa si eso trae ventas.</li>
+      <li>Cada mes cambio de idea sobre qué hacer.</li>
+      <li>Paso más horas en tareas operativas que en vender o atender.</li>
+      <li>Tengo personas o proveedores, pero yo coordino todo y me desborda.</li>
+      <li>No sé cuánto debería invertir ni qué resultado esperar.</li>
+    </ul>
+    <p class="lead" style="margin-top:.1in;font-size:10.2pt"><b style="color:var(--m)">Si marcaste 0 a 1:</b> tu apoyo actual alcanza, ordénalo. <b style="color:var(--m)">2 a 3:</b> hay un trabajo sin dueño, vuelve a la página 4. <b style="color:var(--m)">4 o más:</b> el problema ya no es de tiempo, es de estructura.</p>
+    <div class="dbox"><h3>Mi decisión para el próximo mes</h3>
+      <div class="g">
+        <div><span>Quién decide</span><span class="ln" data-field="dec_decide"></span></div><div><span>Quién hace</span><span class="ln" data-field="dec_hace"></span></div>
+        <div><span>Quién mide</span><span class="ln" data-field="dec_mide"></span></div><div><span>Horas por semana</span><span class="ln" data-field="dec_horas"></span></div>
+        <div class="full"><span>El apoyo que voy a buscar</span><span class="ln" data-field="dec_apoyo"></span></div>
+        <div class="full"><span>Fecha en que reviso si funcionó</span><span class="ln" data-field="dec_revision"></span></div>
+      </div>
+    </div>
+    <div class="limit" style="margin-top:.26in"><h3>Lo que esta guía no hace</h3>Esta guía te ayuda a ver <b>qué tipo de apoyo</b> te falta. No reemplaza ese apoyo: decidir con criterio mes a mes, coordinar a quienes ejecutan y mirar los números para ajustar es un trabajo continuo. Eso es lo que hacemos juntos en <b>EQUIPO</b>.</div>
+  </div>
+  <div class="foot"><span><b>alexitta marketing</b> · Guía · Las personas detrás del negocio</span><span>¿Dudas? Escríbeme por WhatsApp: +56 9 5384 4427</span></div>
+</section>
+
+<section class="page">
+  <div class="cta">
+    <div class="logo">{{LOGO}}</div>
+    <svg class="bigx" viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>
+    <span class="word"><svg viewBox="344.1 704.9 82.4 119.1"><path d="{{X}}"/></svg>EL SIGUIENTE PASO · EQUIPO</span>
+    <h2>Crecemos juntos</h2>
+    <p class="lead">En EQUIPO te acompaño mes a mes para que los tres trabajos tengan dueño: decidimos juntos, coordino la ejecución especializada dentro del alcance acordado y miramos los números para ajustar.</p>
+    <div class="row">
+      <div style="flex:1">
+        <ul>
+          <li>Planificación mensual con foco y prioridades claras.</li>
+          <li>Ejecución especializada dentro del alcance que acordemos.</li>
+          <li>Análisis y optimización, con reuniones de revisión.</li>
+        </ul>
+        <div class="price">Desde $450.000<small style="display:block;margin:4px 0 0">CLP al mes · se cotiza según alcance</small></div>
+        <a class="btn" href="https://wa.me/56953844427?text=Hola%20Alexandra%2C%20descargu%C3%A9%20Qu%C3%A9%20apoyo%20necesita%20tu%20marketing%20el%20pr%C3%B3ximo%20mes%20y%20quiero%20conversar%20sobre%20EQUIPO">Escríbeme EQUIPO por WhatsApp →</a>
+      </div>
+      <div class="qr">{{QR_EQUIPO}}Escanea y escríbeme<br>la palabra EQUIPO</div>
+    </div>
+    <p class="also"><b>¿Todavía no sabes qué apoyo te conviene?</b> Partamos por una asesoría 1 a 1 de 60 minutos ($50.000 CLP): revisamos tu mes real y vemos qué ayuda calza con tu negocio. Escríbeme la palabra ASESORÍA por WhatsApp.</p>
+    <div class="contact">
+      <span>WhatsApp <a href="https://wa.me/56953844427">+56 9 5384 4427</a></span>
+      <span><a href="mailto:alexandra@alexittamarketing.com">alexandra@alexittamarketing.com</a></span>
+      <span>Instagram <a href="https://www.instagram.com/alexittamarketing">@alexittamarketing</a></span>
+    </div>
+  </div>
+</section>
+</body>
+</html>
