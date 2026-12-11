@@ -59,6 +59,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .stack .p1{left:0;top:6%;transform:rotate(-5deg)}
 .stack .p2{right:0;top:0;transform:rotate(4deg);z-index:2}
 .stack .bigx{position:absolute;left:38%;bottom:-6%;width:24%;fill:var(--y);z-index:3;filter:drop-shadow(0 6px 0 rgba(46,10,117,.35))}
+.inc .thumb.ph{aspect-ratio:816/1056;display:grid;place-items:center;background:var(--tint)}
+.inc .thumb.ph b{font:600 clamp(40px,5vw,64px)/1 Fraunces,serif;color:var(--v)}
 /* incluye */
 .inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
 .inc figure{margin:0;display:flex;flex-direction:column;gap:14px}
@@ -174,10 +176,10 @@ footer a{text-decoration:none;font-weight:600}
     <h2>Lo que te llevas</h2>
     <p class="lead">Cuatro páginas pensadas para usarse, no para leerse y guardarse. En 30 minutos tienes tu negocio ordenado en una hoja.</p>
     <div class="inc">
-      <figure><div class="thumb"><img src="vista-1.png" alt="Portada de la plantilla con las instrucciones de uso" loading="lazy" width="816" height="1056"></div><figcaption><span>PÁGINA 1</span><b>Cómo usarla</b><p>Cuatro pasos simples para llenarla en media hora.</p></figcaption></figure>
-      <figure><div class="thumb"><img src="vista-2.png" alt="Plantilla en blanco con las ocho casillas" loading="lazy" width="816" height="1056"></div><figcaption><span>PÁGINA 2</span><b>La plantilla</b><p>Ocho casillas que puedes llenar en el computador o a mano.</p></figcaption></figure>
-      <figure><div class="thumb"><img src="vista-3.png" alt="Ejemplo completado de un estudio de pilates" loading="lazy" width="816" height="1056"></div><figcaption><span>PÁGINA 3</span><b>Un ejemplo completo</b><p>Un negocio de servicios, para que veas el nivel de detalle.</p></figcaption></figure>
-      <figure><div class="thumb"><img src="vista-4.png" alt="Preguntas para revisar la plantilla" loading="lazy" width="816" height="1056"></div><figcaption><span>PÁGINA 4</span><b>Revísala con criterio</b><p>Cuatro preguntas para revisarla y cómo ordenar lo que no cuadra.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>01</b></div><figcaption><span>PÁGINA 1</span><b>Cómo usarla</b><p>Cuatro pasos simples para llenarla en media hora.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>02</b></div><figcaption><span>PÁGINA 2</span><b>La plantilla</b><p>Ocho casillas que puedes llenar en el computador o a mano.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>03</b></div><figcaption><span>PÁGINA 3</span><b>Un ejemplo completo</b><p>Un negocio de servicios, para que veas el nivel de detalle.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>04</b></div><figcaption><span>PÁGINA 4</span><b>Revísala con criterio</b><p>Cuatro preguntas para revisarla y cómo ordenar lo que no cuadra.</p></figcaption></figure>
     </div>
   </div>
 </section>

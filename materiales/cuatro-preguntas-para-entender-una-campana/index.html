@@ -59,6 +59,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .stack .p1{left:0;top:6%;transform:rotate(-5deg)}
 .stack .p2{right:0;top:0;transform:rotate(4deg);z-index:2}
 .stack .bigx{position:absolute;left:38%;bottom:-6%;width:24%;fill:var(--y);z-index:3;filter:drop-shadow(0 6px 0 rgba(46,10,117,.35))}
+.inc .thumb.ph{aspect-ratio:816/1056;display:grid;place-items:center;background:var(--tint)}
+.inc .thumb.ph b{font:600 clamp(40px,5vw,64px)/1 Fraunces,serif;color:var(--v)}
 /* incluye */
 .inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
 .inc figure{margin:0;display:flex;flex-direction:column;gap:14px}
@@ -174,10 +176,10 @@ footer a{text-decoration:none;font-weight:600}
     <h2>Lo que te llevas</h2>
     <p class="lead">Una forma de leer tus campañas que sirve en cualquier plataforma. Cada pregunta se responde con tus propios números, en tu administrador de anuncios y en tu registro de ventas.</p>
     <div class="inc">
-      <figure><div class="thumb"><img src="vista-1.png" alt="Portada de la guía" loading="lazy" width="816" height="1056"></div><figcaption><span>EL PUNTO DE PARTIDA</span><b>Por qué un buen panel no siempre es una buena campaña</b><p>Y cómo usar la guía con tus datos.</p></figcaption></figure>
-      <figure><div class="thumb"><img src="vista-2.png" alt="Una de las preguntas de la guía" loading="lazy" width="816" height="1056"></div><figcaption><span>LAS CUATRO PREGUNTAS</span><b>Con método para responderlas</b><p>Pasos y cálculos simples para revisar tus campañas con criterio.</p></figcaption></figure>
-      <figure><div class="thumb"><img src="vista-4.png" alt="Otra de las preguntas de la guía" loading="lazy" width="816" height="1056"></div><figcaption><span>ERRORES Y RECOMENDACIONES</span><b>Lo que veo en las cuentas publicitarias</b><p>El error más común en cada caso y qué te recomiendo hacer, con un ejemplo.</p></figcaption></figure>
-      <figure><div class="thumb"><img src="vista-6.png" alt="Página de decisión" loading="lazy" width="816" height="1056"></div><figcaption><span>TU DECISIÓN</span><b>¿Ajustar, esperar o apagar?</b><p>El orden en que reviso una campaña y tu decisión por escrito.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>01</b></div><figcaption><span>EL PUNTO DE PARTIDA</span><b>Por qué un buen panel no siempre es una buena campaña</b><p>Y cómo usar la guía con tus datos.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>02</b></div><figcaption><span>LAS CUATRO PREGUNTAS</span><b>Con método para responderlas</b><p>Pasos y cálculos simples para revisar tus campañas con criterio.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>03</b></div><figcaption><span>ERRORES Y RECOMENDACIONES</span><b>Lo que veo en las cuentas publicitarias</b><p>El error más común en cada caso y qué te recomiendo hacer, con un ejemplo.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>04</b></div><figcaption><span>TU DECISIÓN</span><b>¿Ajustar, esperar o apagar?</b><p>El orden en que reviso una campaña y tu decisión por escrito.</p></figcaption></figure>
     </div>
   </div>
 </section>

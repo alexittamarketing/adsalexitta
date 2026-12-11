@@ -59,6 +59,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .stack .p1{left:0;top:6%;transform:rotate(-5deg)}
 .stack .p2{right:0;top:0;transform:rotate(4deg);z-index:2}
 .stack .bigx{position:absolute;left:38%;bottom:-6%;width:24%;fill:var(--y);z-index:3;filter:drop-shadow(0 6px 0 rgba(46,10,117,.35))}
+.inc .thumb.ph{aspect-ratio:816/1056;display:grid;place-items:center;background:var(--tint)}
+.inc .thumb.ph b{font:600 clamp(40px,5vw,64px)/1 Fraunces,serif;color:var(--v)}
 /* incluye */
 .inc.tres{grid-template-columns:repeat(3,minmax(0,1fr));max-width:900px}
 .inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
@@ -178,9 +180,9 @@ footer a{text-decoration:none;font-weight:600}
     <h2>Lo que te llevas</h2>
     <p class="lead">Una forma clara de distinguir una lista de ideas de un plan que se puede cumplir, y de ver qué le falta al tuyo.</p>
     <div class="inc tres">
-      <figure><div class="thumb"><img src="vista-2.png" alt="Por qué fallan los planes" loading="lazy" width="816" height="1056"></div><figcaption><span>EL PUNTO DE PARTIDA</span><b>Por qué la mayoría de los planes no llega al día 30</b><p>Y la diferencia entre ideas y un plan.</p></figcaption></figure>
-      <figure><div class="thumb"><img src="vista-3.png" alt="Las piezas de una hoja de ruta" loading="lazy" width="816" height="1056"></div><figcaption><span>SEIS PIEZAS</span><b>Lo que no puede faltar</b><p>Por qué importa cada una y la señal de que falta.</p></figcaption></figure>
-      <figure><div class="thumb"><img src="vista-5.png" alt="Puntaje del plan" loading="lazy" width="816" height="1056"></div><figcaption><span>TU PUNTAJE</span><b>¿Qué tan cerca estás?</b><p>Revisa tu plan y anota lo que le falta.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>01</b></div><figcaption><span>EL PUNTO DE PARTIDA</span><b>Por qué la mayoría de los planes no llega al día 30</b><p>Y la diferencia entre ideas y un plan.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>02</b></div><figcaption><span>SEIS PIEZAS</span><b>Lo que no puede faltar</b><p>Por qué importa cada una y la señal de que falta.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>03</b></div><figcaption><span>TU PUNTAJE</span><b>¿Qué tan cerca estás?</b><p>Revisa tu plan y anota lo que le falta.</p></figcaption></figure>
     </div>
   </div>
 </section>
