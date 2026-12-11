@@ -89,6 +89,16 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .dl .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .dl .facts span{border:1px solid #5a3aa8;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700}
 .dl .btn{margin-top:24px}
+.sus{margin-top:20px;display:grid;gap:6px}
+.sus label{font-weight:700;font-size:14px;color:#fff;margin-top:8px}
+.sus input[type=text],.sus input[type=email]{font:inherit;font-size:16px;padding:13px 16px;border-radius:12px;border:2px solid #5a3aa8;background:#fff;color:var(--ink)}
+.sus input:focus{outline:3px solid var(--y);outline-offset:2px}
+.sus .ok{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:13px;color:#d9cdfb;margin-top:12px}
+.sus .ok input{width:18px;height:18px;margin-top:2px;accent-color:var(--y);flex:none}
+.sus .btn{margin-top:14px;justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:800}
+.sus .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.sus-ok{margin-top:20px;background:#fff;color:var(--m);border-radius:16px;padding:20px 22px;font-weight:600}
+.sus-ok b{display:block;font:600 22px/1.2 Fraunces,serif;margin-bottom:6px}
 .dl .help{font-size:13px;margin-top:14px;color:#b9a9ef}
 /* siguiente nivel */
 .next{background:var(--y)}
@@ -129,7 +139,7 @@ footer a{text-decoration:none;font-weight:600}
   <div class="nav">
     <a class="logo" href="../../" aria-label="alexitta marketing, ir al inicio">{{LOGO}}</a>
     <a class="back" href="../../#materiales">← Todos los materiales</a>
-    <a class="btn btn-v" href="{{PDF}}" download>Descargar gratis</a>
+    <a class="btn btn-v" href="#descargar">Recibir gratis</a>
   </div>
 </header>
 
@@ -141,10 +151,10 @@ footer a{text-decoration:none;font-weight:600}
       <h1>Qué apoyo necesita tu marketing el próximo mes</h1>
       <p class="lead">Antes de contratar a alguien, o de seguir haciéndolo todo tú, define qué tipo de ayuda te falta de verdad. Según tus horas reales, no según las que te gustaría tener.</p>
       <div class="ctas">
-        <a class="btn btn-y" href="{{PDF}}" download>{{ICON_DL}}Descargar la guía (PDF)</a>
+        <a class="btn btn-y" href="#descargar">{{ICON_DL}}Recibir la guía gratis</a>
         <a class="btn btn-o" href="#que-incluye">Ver qué incluye</a>
       </div>
-      <p class="note">Gratis, sin registro. PDF rellenable de 6 páginas, tamaño carta.</p>
+      <p class="note">Gratis. Te la envío a tu correo al instante. PDF rellenable de 6 páginas, tamaño carta.</p>
     </div>
     <div class="stack" aria-hidden="true">
       <img class="p1" src="vista-1.png" alt="" width="816" height="1056">
@@ -166,11 +176,23 @@ footer a{text-decoration:none;font-weight:600}
       </ul>
     </div>
     <div class="dl">
-      <h3>Descárgala ahora</h3>
-      <p>Ábrela con Adobe Acrobat Reader, Vista Previa (Mac) o tu navegador para escribir directo en el PDF. O imprímela.</p>
+      <h3>Te la envío a tu correo</h3>
+      <p>Déjame tu nombre y tu correo. En un minuto te llega la guía y quedas en mi comunidad: un correo al mes con ideas prácticas para tu marketing.</p>
       <div class="facts"><span>PDF rellenable</span><span>6 páginas</span><span>Tamaño carta</span><span>Gratis</span></div>
-      <a class="btn btn-y" href="{{PDF}}" download>{{ICON_DL}}Descargar la guía</a>
-      <p class="help">¿No se descarga? <a href="{{PDF}}" target="_blank" rel="noopener">Ábrela en una pestaña nueva</a> o escríbeme por WhatsApp.</p>
+      <form id="sus" class="sus" method="POST" action="https://d090655d.sibforms.com/serve/MUIFAHOSB7uV6pNx0vzg4iIu6LRHtZzzUanat1ptMJergX0yK8gMtQA6gFc20xramnAcwTjRSI8u4KdKPIoe6x5EN6srMBKZodP1KeL-1AgzWHUzHVOLiL3cm197FyoNJVI059WZI2L4VXVE3sneFkm2nJdvA8ZOSYLs9ZE_1Zri_fInGQZw5MO5YRxk2CebNxlyfNRcr877B0sLMw==" target="sus-frame">
+        <label for="NOMBRE">Tu nombre</label>
+        <input id="NOMBRE" name="NOMBRE" type="text" maxlength="200" autocomplete="given-name" placeholder="Ej: Carolina">
+        <label for="EMAIL">Tu correo</label>
+        <input id="EMAIL" name="EMAIL" type="email" autocomplete="email" required placeholder="tucorreo@ejemplo.cl">
+        <label class="ok"><input type="checkbox" id="OPT_IN" name="OPT_IN" value="1" required> <span>Acepto recibir la guía y los correos de Alexitta Marketing. Puedo darme de baja cuando quiera.</span></label>
+        <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="locale" value="es">
+        <input type="hidden" name="html_type" value="simple">
+        <button class="btn btn-y" type="submit">Enviarme la guía</button>
+        <p class="help">Uso tu correo solo para esto. <a href="../../privacidad/">Aviso de privacidad</a>.</p>
+      </form>
+      <div id="sus-ok" class="sus-ok" hidden role="status"><b>¡Listo! Revisa tu correo.</b>Te envié la guía. Si no la ves en 5 minutos, revisa Promociones o Spam.</div>
+      <iframe name="sus-frame" id="sus-frame" title="envío del formulario" hidden></iframe>
     </div>
   </div>
 </section>
@@ -219,5 +241,11 @@ footer a{text-decoration:none;font-weight:600}
 <a class="wa" href="https://wa.me/56953844427?text=Hola%20Alexandra" target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp">
   <svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.3 1.4 3.5 2.4 3.7 5.9 5.2c2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.3z"/></svg>
 </a>
+<script>
+(function(){var f=document.getElementById('sus');if(!f)return;var sent=false;
+f.addEventListener('submit',function(){sent=true;var b=f.querySelector('button');b.disabled=true;b.textContent='Enviando…';});
+document.getElementById('sus-frame').addEventListener('load',function(){if(!sent)return;f.hidden=true;document.getElementById('sus-ok').hidden=false;});
+})();
+</script>
 </body>
 </html>
