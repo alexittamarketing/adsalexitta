@@ -11,7 +11,7 @@ G=[('mi-negocio-en-una-pagina','Mi negocio en una página','plantilla','Bloquea 
 HOLA='Hola{% if contact.NOMBRE %}, {{ contact.NOMBRE }}{% endif %}:'
 def btn(txt,url): return f'<table role="presentation" cellpadding="0" cellspacing="0" style="margin:26px 0"><tr><td style="background:#fcee21;border-radius:999px"><a href="{url}" style="display:inline-block;padding:14px 28px;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#2e0a75;text-decoration:none">{txt}</a></td></tr></table>'
 def p(t): return f'<p style="margin:0 0 16px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;color:#1d0b4a">{t}</p>'
-def wrap(pre, body):
+def wrap(pre, body, foot='porque descargaste una guía gratis de Alexitta Marketing'):
     return f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Alexitta Marketing</title></head>
 <body style="margin:0;padding:0;background:#f5f2ff">
 <div style="display:none;max-height:0;overflow:hidden">{pre}</div>
@@ -19,7 +19,7 @@ def wrap(pre, body):
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border-radius:16px;overflow:hidden">
 <tr><td style="background:#6300ff;padding:22px 32px;font-family:Arial,Helvetica,sans-serif;font-size:26px;font-weight:bold;color:#ffffff;letter-spacing:-0.5px">alexitta<span style="color:#fcee21">.</span></td></tr>
 <tr><td style="padding:32px">{body}</td></tr>
-<tr><td style="padding:20px 32px;background:#2e0a75;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;color:#d9cdfb">Recibes este correo porque descargaste una guía gratis de Alexitta Marketing.<br><a href="{BASE}" style="color:#fcee21">alexittamarketing.github.io/adsalexitta</a> · <a href="{{{{ unsubscribe }}}}" style="color:#fcee21">Darme de baja</a></td></tr>
+<tr><td style="padding:20px 32px;background:#2e0a75;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;color:#d9cdfb">Recibes este correo {foot}.<br><a href="{BASE}" style="color:#fcee21">alexittamarketing.github.io/adsalexitta</a> · <a href="{{{{ unsubscribe }}}}" style="color:#fcee21">Darme de baja</a></td></tr>
 </table></td></tr></table></body></html>'''
 emails=[]
 for i,(slug,title,kind,tip) in enumerate(G,1):
@@ -36,6 +36,6 @@ b3=p(HOLA)+p('Te quiero hacer una sola pregunta: <b>¿qué es lo que más te cue
 emails.append(('bienvenida-3','¿Qué es lo que más te cuesta hoy?','Tu respuesta decide mi próxima guía.',b3))
 idx=[]
 for name,subj,pre,body in emails:
-    open(f'{OUT}/{name}.html','w').write(wrap(pre,body)); idx.append(f'{name}\t{subj}\t{pre}')
+    open(f'{OUT}/{name}.html','w').write(wrap(pre,body,*(['porque te sumaste a Negocios que Crecen by Alexitta'] if name.startswith('bienvenida') else []))); idx.append(f'{name}\t{subj}\t{pre}')
 open(f'{OUT}/asuntos.tsv','w').write('\n'.join(idx)+'\n')
 print('\n'.join(idx))
