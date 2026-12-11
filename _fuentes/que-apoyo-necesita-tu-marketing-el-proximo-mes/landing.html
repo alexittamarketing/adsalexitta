@@ -59,6 +59,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .stack .p1{left:0;top:6%;transform:rotate(-5deg)}
 .stack .p2{right:0;top:0;transform:rotate(4deg);z-index:2}
 .stack .bigx{position:absolute;left:38%;bottom:-6%;width:24%;fill:var(--y);z-index:3;filter:drop-shadow(0 6px 0 rgba(46,10,117,.35))}
+.inc .thumb.ph{aspect-ratio:816/1056;display:grid;place-items:center;background:var(--tint)}
+.inc .thumb.ph b{font:600 clamp(40px,5vw,64px)/1 Fraunces,serif;color:var(--v)}
 /* incluye */
 .inc.tres{grid-template-columns:repeat(3,minmax(0,1fr));max-width:900px}
 .inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
@@ -178,9 +180,9 @@ footer a{text-decoration:none;font-weight:600}
     <h2>Lo que te llevas</h2>
     <p class="lead">Una forma clara de ver qué parte de tu marketing está sin dueño y de elegir el apoyo que te conviene para el próximo mes.</p>
     <div class="inc tres">
-      <figure><div class="thumb"><img src="vista-2.png" alt="Los tres trabajos del marketing" loading="lazy" width="816" height="1056"></div><figcaption><span>EL PUNTO DE PARTIDA</span><b>Tu marketing no es un trabajo, son tres</b><p>Y el error más común al buscar ayuda.</p></figcaption></figure>
-      <figure><div class="thumb"><img src="vista-4.png" alt="Tipos de apoyo" loading="lazy" width="816" height="1056"></div><figcaption><span>TIPOS DE APOYO</span><b>Cuándo sirve cada uno</b><p>Con sus riesgos y la señal de que ya no alcanza.</p></figcaption></figure>
-      <figure><div class="thumb"><img src="vista-5.png" alt="Tu decisión" loading="lazy" width="816" height="1056"></div><figcaption><span>TU DECISIÓN</span><b>Tu próximo mes por escrito</b><p>Quién decide, quién hace y quién mide.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>01</b></div><figcaption><span>EL PUNTO DE PARTIDA</span><b>Tu marketing no es un trabajo, son tres</b><p>Y el error más común al buscar ayuda.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>02</b></div><figcaption><span>TIPOS DE APOYO</span><b>Cuándo sirve cada uno</b><p>Con sus riesgos y la señal de que ya no alcanza.</p></figcaption></figure>
+      <figure><div class="thumb ph" aria-hidden="true"><b>03</b></div><figcaption><span>TU DECISIÓN</span><b>Tu próximo mes por escrito</b><p>Quién decide, quién hace y quién mide.</p></figcaption></figure>
     </div>
   </div>
 </section>
