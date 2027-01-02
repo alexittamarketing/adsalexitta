@@ -147,6 +147,7 @@ footer a{text-decoration:none;font-weight:600}
 .faq summary{font-weight:800;color:var(--m);cursor:pointer;font-size:17px}.faq details p{margin-top:10px;color:var(--soft)}
 .thanks .wrap{display:block}.thanks h1{max-width:none}
 @media(max-width:700px){.gal{grid-template-columns:minmax(0,1fr)}}
+.taller[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -176,6 +177,7 @@ footer a{text-decoration:none;font-weight:600}
         <li><b>Revisa tu correo.</b> Si no lo ves, busca en spam o Promociones.</li>
         <li><b>Ábrelo en tu computador.</b> Descarga el ZIP, descomprímelo y abre <b>index.html</b> con Google Chrome.</li>
         <li><b>Practica con el ejemplo.</b> En Inicio pulsa «Cargar ejemplo ficticio» y recorre cada sección.</li>
+        <li class="taller"><b>Reserva tu cupo en el taller.</b> Es el jueves 21 de enero a las 19:00, hora de Chile, por videollamada. Hay 20 cupos, por orden de reserva. <a href="https://wa.me/56953844427?text=Hola%20Alexandra%2C%20compr%C3%A9%20%C2%BFTu%20publicidad%20est%C3%A1%20funcionando%3F%20y%20quiero%20reservar%20mi%20cupo%20para%20el%20taller%20del%20jueves%2021%20de%20enero" target="_blank" rel="noopener"><b>Reservar por WhatsApp</b></a></li>
       </ol>
     </div>
     <div class="dl">
@@ -186,6 +188,9 @@ footer a{text-decoration:none;font-weight:600}
   </div>
 </section>
 </main>
+<script>
+if(Date.now()>=Date.parse('2027-01-21T22:00:00Z'))document.querySelectorAll('.taller').forEach(function(e){e.hidden=true});
+</script>
 <script>
 if(new URLSearchParams(location.search).get('estado')==='pendiente'){
   document.getElementById('tag').textContent='PAGO EN REVISIÓN';
