@@ -146,6 +146,14 @@ footer a{text-decoration:none;font-weight:600}
 .faq summary{font-weight:800;color:var(--m);cursor:pointer;font-size:17px}.faq details p{margin-top:10px;color:var(--soft)}
 .thanks .wrap{display:block}.thanks h1{max-width:none}
 @media(max-width:700px){.gal{grid-template-columns:minmax(0,1fr)}}
+.taller[hidden]{display:none}
+section.taller{background:var(--m);color:var(--w)}
+section.taller .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,64px);align-items:center}
+section.taller h2{color:var(--w)}section.taller .lead{color:#efe8ff}
+section.taller .cuando{border-left:4px solid var(--y);padding-left:24px}
+section.taller .cuando b{display:block;font:600 clamp(28px,3.4vw,40px)/1.15 Fraunces,serif;color:var(--y)}
+section.taller .cuando p{margin-top:12px;color:#efe8ff}
+@media(max-width:760px){section.taller .wrap{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -205,6 +213,19 @@ footer a{text-decoration:none;font-weight:600}
       <div class="facts"><span>Funciona sin internet</span><span>Tus datos no salen de tu computador</span><span>Incluye manual de uso</span></div>
       <a class="btn btn-y" href="https://www.mercadopago.cl/checkout/v1/redirect?pref_id=420264395-6612a5fb-2003-4f51-82de-1c0df406ee89">¡Es para mí!</a>
       <p class="help">Pagas con Mercado Pago, con cualquier tarjeta de débito o crédito.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band taller" id="taller">
+  <div class="wrap">
+    <div>
+      <h2>La llenamos en vivo, con tus números</h2>
+      <p class="lead">Si compras la herramienta antes del taller, puedes reservar un cupo para usarla conmigo, paso a paso. Está incluido en los $9.900.</p>
+    </div>
+    <div class="cuando">
+      <b>Jueves 21 de enero, 19:00</b>
+      <p>Hora de Chile. 60 minutos por videollamada. Son 20 cupos, por orden de reserva. Después de pagar te muestro cómo reservar el tuyo.</p>
     </div>
   </div>
 </section>
@@ -276,6 +297,9 @@ footer a{text-decoration:none;font-weight:600}
   </div>
 </section>
 </main>
+<script>
+if(Date.now()>=Date.parse('2027-01-21T22:00:00Z'))document.querySelectorAll('.taller').forEach(function(e){e.hidden=true});
+</script>
 
 
 <footer class="band">
